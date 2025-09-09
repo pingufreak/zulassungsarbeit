@@ -1,0 +1,62 @@
+\chapter{Fernzugriff mit Wireguard}
+In diesem Abschnitt wird der Fernzugriff mit Wireguard beschrieben, sodass vom Android Handy aus auf das Grafana-Dashboard zugegriffen werden kann.
+\subsection{Port Forwarding}
+Der Zugriff auf Wireguard aus dem Internet erfolgt über ein Port-Forwarding eines Vodafone-Kabel-Routers, welches in der Abbildung 13.1 sichtbar ist.
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/wireguardportforwarding.pdf}
+ \caption{Fernzugriff: Router Port-Forwarding}
+ \label{a1}
+\end{figure}
+\subsection{DynDNS}
+Da das Android-Handy die IP-Adresse von Wireguard kennen muss, diese sich aber in regelmäßigen Abständen ändert, wird der DynDNS-Dienst no-ip.org verwendet. Die Abbildung 13.2 zeigt die DynDNS-Konfiguration des Routers.\\
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/wireguarddyndns.pdf}
+ \caption{Fernzugriff: Router DynDNS}
+ \label{a1}
+\end{figure}
+\subsection{Installation unter Linux}
+Die Konfiguration von Wireguard gestaltete sich sehr einfach. Die wichtigsten Schritte werden nachfolgend aufgelistet:\\
+\\
+Das Listing 13.1 zeigt die Generierung von dem privatem und öffentlichen Schlüssel.
+\begin{lstlisting}[language=Bash, caption={Fernzugriff: Wireguard Schlüssel generieren}\label{wireguard02}]
+wg genkey > privatekey
+wg pubkey < privatekey > publickey
+\end{lstlisting}
+Das Listing 13.2 zeigt die Konfigruationsdatei /etc/wireguard/wireguard.conf:
+\begin{lstlisting}[language=Bash, caption={Fernzugriff: Wireguard Linux-Konfiguration}\label{wireguard01}]
+[Interface]
+Address = 10.10.0.1/24
+ListenPort = 45670
+PrivateKey = private_key 
+
+[Peer]
+PublicKey = public_key
+AllowedIPs = 10.10.0.2/32
+Endpoint = 192.168.0.182:37879
+\end{lstlisting}
+Der private Schlüssel private_key wurde durch den Inhalt der Datei privatekey ersetzt. Die Datei privatekey wurde danach gelöscht. Der öffentliche Schlüssel public_key wurde mit dem öffentlichen Schlüssel der Android-App aus dem nächsten Abschnitt ersetzt.\\
+\\
+In Listing 13.3 wird die Berechtigung der Konfigurationsdatei geändert, der Dienst in SystemD aktiviert und der Raspberry Pi neu gestartet.
+\begin{lstlisting}[language=Bash, caption={Fernzugriff: Wireguard Linux-Aktivierung}\label{wireguard01}]
+chmod 600 /etc/wireguard/wireguard.conf
+systemctl enable wg-quick@wireguard
+reboot
+\end{lstlisting}
+\subsection{Verwendung Android App}
+Die Android-App wurde vom offiziellen Google-Playstore installiert. \cite{APP23} Bei der Konfiguration wird automatisch ein privater und öffentlicher Schlüssel für die Android App erstellt. Der öffentliche Schlüssel wurde dabei in der Konfigurationsdatei im vorherigen Abschnitt eingetragen. Der öffentliche Schlüssel aus der Datei publickey wurde in der Android-App eingetragen. Die Abbildung 13.3 zeigt die konfigurierte Android-App mit bereits aktiviertem VPN.\\
+\\
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/wireguardandroid.pdf}
+ \caption{Fernzugriff: Android App}
+ \label{a1}
+\end{figure}
+\subsection{Zugriff auf Grafana}
+Die Abbildung 13.4 zeigt einen Screenshot des Grafana-Dashboards unter Android. Das Dashboard wurde für die Auflösung des Android-Handys angepasst. \begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/android.pdf}
+ \caption{Fernzugriff: Android Grafana}
+ \label{a1}
+\end{figure}

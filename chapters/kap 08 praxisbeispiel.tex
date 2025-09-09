@@ -1,0 +1,84 @@
+\chapter{Praxisbeispiel}
+Im Rahmen des Praxisbeispiels wurde ein Spiel konzipiert und implementiert, das die Anwendung von Hashfunktionen in einem interaktiven Kontext verdeutlicht. Zunächst wird die grundlegende Funktionsweise des Spiels beschrieben, bevor auf die eingesetzte Hardware eingegangen und deren Auswahl im Hinblick auf die spezifischen Anforderungen begründet wird. Anschließend wird der Ablauf einer exemplarischen Spielrunde dargestellt, um das Konzept praxisnah zu veranschaulichen. Darauf aufbauend erfolgt eine Messung des Stromverbrauchs der verwendeten Hashfunktion mittels Power-Profiling, wodurch sich Aussagen zur Energieeffizienz ableiten lassen. Abschließend werden die Ergebnisse inhaltlich reflektiert und im Hinblick auf die Zielsetzung des Praxisbeispiels eingeordnet.
+
+\section{Konzeption des Spiels}
+Das entwickelte Spiel soll die Sicherheitseigenschaften von Hashfunktionen kritisch hinterfragen. Hashfunktionen können bei der Verwendung atomar unabhängiger Daten ohne semantischen Kontext als sicher gelten. In diesem Spiel wird ein semantischer zwischen den Daten hergestellt, sodass das Urbild der Hashfunktion erraten werden kann. 
+
+Für das Spiel werden zwei Spieler benötigt, die sich nicht kennen. 
+
+Der erste Spieler gibt ein geheimes Wort ein und darauffolgend beliebig viele Hinweiswörter, welche das geheime Wort beschreiben. Alle eingegeben Wörter werden mit der Hashfunktion SHA-256 verarbeitet und die resultierenden Hashwerte in einer Hashtabelle gespeichert. Auf dem Mikrocontroller selbst liegen somit ausschließlich die Hashwerte vor. Da eine Hashfunktion so gestaltet sein sollte, dass eine Rückführung auf das ursprüngliche Urbild praktisch nicht möglich ist, sollte schwierig sein, dass geheime Wort zu erraten.
+
+Die Aufgabe des zweiten Spielers besteht darin, das geheime Wort zu erraten. Dazu versucht er zunächst die Hinweiswörter zu erraten, da diese weniger spezifisch sind und somit einfacher zu erraten sind. Jedes eingegebene Wort wird wiederum mit der Hashfunktion SHA-256 verarbeitet und mit den gespeicherten Hashwerten aus der Hashtabelle verglichen. Das Programm gibt eine Rückmeldung, ob ein Treffer vorliegt oder nicht. Der Spieler sich anhand der erratenen Hinweiswörter dem geheimen Lösungswort annähern.
+\section{Hardware}
+Als Hardware wurde ein Raspberry Pi Pico 1 W und eine Raspberry Pi Pico 2 W verwendet. Die relevanten Unterschiede im Bezug auf das Hashen sind in der folgenden Tabelle dargestellt:
+\begin{table}[h!]
+\centering
+\begin{tabular}{lcc}
+\toprule
+\textbf{Eigenschaft} & \textbf{Raspberry Pi Pico 1} & \textbf{Raspberry Pi Pico 2} \\
+\midrule
+Prozessor & RP2040 (Cortex-M0+) & RP2350 (Cortex-M33 oder RISC-V) \\
+Taktfrequenz & bis 133\,MHz & bis 150\,MHz \\
+Krypto-Hardware & keine & SHA256, AES, Public-Key \\
+\bottomrule
+\end{tabular}
+\caption{Kompakter Vergleich Raspberry Pi Pico 1 und Pico 2}
+\label{tab:pico-kompakt}
+\end{table}
+Der Pico 1 arbeitet deutlich langsamer als der Pico 2, welcher darüber hinaus eine Hardware-Beschleunigung für die SHA256-Hash-Funktion bereitstellt. Da eingebettete Systeme häufig mit Batterien oder Knopfzellen betrieben werden, ist ein Vergleich der beiden Pico-Modelle insbesondere hinsichtlich ihres Stromverbrauchs von Interesse. In der Praxis kann eine leistungsfähigere und effizientere Implementierung der Hash-Funktion den Energiebedarf reduzieren und die Laufzeit verlängern. Aus diesen Gründen wurde die Pico-Serie im Rahmen dieser Arbeit ausgewählt, da sie eine etablierte Plattform für die Mikrocontroller RP2040 und RP2350 bietet.
+\section{Implementierung}
+Die Implementierung erfolgte unter Verwendung des Pico-SDK in der Programmiersprache C. Zur Nutzung der Hardware-Beschleunigung für SHA256 wurde das Beispiel hello\_sha256.c aus den pico-examples herangezogen und entsprechend angepasst. In dem Beispiel-Code existiert eine NIST-Test-Funktion, mit der zunächst 1 MB Daten mit dem ASCII Zeichen a erzeugt und dann gehasht werden. Der erwartete Hash befindet sich in der NIST Spezifikation. Diese Funktion wurde angepasst, sodass statt 1 MB nun 10 MB Daten gehasht werden. Durch die längere Verarbeitungszeit sind die zeitlichen Unterschiede messbar. Da die angepasste Implementierung Zeichenkettenfunktionen verwendet, wird der Null-Charakter der Eingabestrings entsprechend belassen, um einen Pufferüberlauf zu vermeiden. Für die Software-Implementierung von SHA256 wurde auf die bestehene Library sha256.c von Brand Conte zurückgegriffen. \footnote{\url{https://github.com/B-Con/crypto-algorithms}} Die erzeugten Hashwerte werden in einer Hashtabelle gespeichert. Für deren Umsetzung kam die bestehende Softwarebibliothek uthash von Troy D. Hanson zum Einsatz. uthash besteht aus einem einzelnen Header und muss nicht als separate Bibliothek gelinkt werden. \footnote{\url{https://troydhanson.github.io/uthash/userguide.html}}
+
+Die Hashwerte wurden entsprechend der Dokumentation von uthash in eine einfache Struktur gespeichert, die im Quellcode wortTpl heißt.
+
+Im Quellcode werden die folgenden Makros verwendet und erleichtern die Ausführung von Tests und den Unterschieden zwischen dem Pico 1 und Pico 2.
+\begin{table}[h!]
+\centering
+\begin{tabularx}{\textwidth}{|l|X|}
+\hline
+\textbf{Makro} & \textbf{Beschreibung} \\ \hline
+SHA256\_HW & Aktiviert die SHA256-Hardware-Beschleunigung vom Pico 2 W \\ \hline
+DEBUG & Der Hashwert wird bei jeder Eingabe ausgegeben \\ \hline
+PPK\_LOGIC\_DEBUG & Eine Hilfsfunktion zum Power-Profiling zur Orientierung des Stromverbrauchs einzelner Anweisungen \\ \hline
+\end{tabularx}
+\caption{Implementierung: Makros}
+\label{tab:makros}
+\end{table}
+In der folgenden Tabelle werden die wichtigsten Funktionen beschrieben.
+\begin{table}[h!]
+\centering
+\begin{tabularx}{\textwidth}{|l|X|}
+\hline
+\textbf{Funktion} & \textbf{Beschreibung} \\ \hline
+togglePPK2Gpio & Kodiert eine Dezimalzahl zu einer Binärzahl, welche 8 GPIO's vom Pico schaltet. Die GPIOs sind an den Nordic PPK2 angeschlossen und erleichtern das Auswerten des Power-Profilings. \\ \hline
+setupPPK2Gpio & Konfiguriert die dafür vorgesehenen GPIO-Ports für die Ausgabe \\ \hline
+hashBerechnen & Generiert einen Hash zu einem eingegebenen Wort. \\ \hline
+wortHashEinfuegen & Fügt ein gehashtes Wort in die Hashtabelle ein. Der erste Eintrag wird als Lösungswort markiert. Diese Funktion wird für den ersten Benutzer verwendet.\\ \hline
+wortHashFinden & Sucht einen Hash in der Hashtabelle. Diese Funktion wird für den zweiten Benutzer verwendet.\\ \hline
+performanceTest & Hasht einen Puffer von 10 MB und wertet die vergangene Zeit aus.\\ \hline
+\end{tabularx}
+\caption{Implementierung: Funktionen}
+\label{tab:funktionen}
+\end{table}
+\section{Beispielhafter Spielablauf}
+Spieler 1 gibt das geheime Wort „apfel“ zusammen mit den Hinweiswörtern „klein“, „rot“, „gruen“, „rund“, „kuchen“ und „saftig“ ein. Nach jeder Eingabe werden die Wörter mittels der Funktion hashBerechnen gehasht und anschließend mit wortHashEinfuegen in der Hashtabelle gespeichert.
+
+Spieler 2 beginnt mit dem Wort „lebendig“. Dieses wird ebenfalls gehasht und über wortHashFinden in der Hashtabelle gesucht. Da Spieler 1 dieses Wort nicht eingegeben hat, wird keine Übereinstimmung gefunden. Spieler 2 schließt daraus, dass das gesuchte Wort kein Lebewesen beschreibt, und grenzt daraufhin die Hinweiswörter weiter ein. Das nächste eingegebene Wort „gross“ wird ebenfalls nicht gefunden, wodurch bestätigt wird, dass das gesuchte Wort klein ist (Übereinstimmung mit „klein“). Danach gibt er „eckig“ ein, was ebenfalls keine Treffer liefert, testet anschließend „rund“ – hier wird eine Übereinstimmung gefunden – und schließlich „grün“, was ebenfalls korrekt erkannt wird. Daraufhin schließt Spieler 2 instinktiv, dass das gesuchte Wort „apfel“ sein könnte, was durch die bestätigt wird. Die Watchdog vom Controller startet den Pico neu, wodurch die Hashtabelle gelöscht wird und das Spiel zurückgesetzt wird.
+\section{Messung des Stromverbrauchs mittels Power-Profiling}
+Der Performancetest gibt auf der seriellen Konsole die benötigte Zeit für die Hashgenerierung aus. Die Zeiten wurden zusammen mit den Logic-Analyzer Ports im PowerProfiling abgelichen. In der folgenden Tabelle sind die Ergebniswerte. Es ist erkennbar, dass der Pico 2 wesentlich schneller und energieeffizienter Arbeitet als der Pico 1. Die Geschwindigkeit mit aktivierter SHA256 Beschleunigung ist 24,5 Mal schneller als bei der Software-Implementierung auf dem Pico 1. Die Software-Implementierung auf dem Pico 2 ist immerhin noch 10,5 Mal schneller. Der Stromverbrauch ist mit der Hardware-Beschleunigung im Mikrokapazität-Bereich während die Software-Implementierung im Millikapazitäts-Bereich liegt.
+\begin{table}[h!]
+\centering
+\begin{tabular}{l l c c}
+\toprule
+\textbf{Pico} & \textbf{SHA256} & \textbf{Zeit} & \textbf{Kapazität} \\
+\midrule
+2 & Software & 42\,ms & $\sim 180\,\mu C$ \\
+2 & Hardware & 4\,ms & $\sim 19\,\mu C$ \\
+1 & Software & 98\,ms & 3,23\,mC \\
+\bottomrule
+\end{tabular}
+\caption{Vergleich SHA256 Berechnung auf Raspberry Pi Pico 1 und 2}
+\label{tab:sha256-pico}
+\end{table}
+\section{Reflexion der Ergebnisse}
+Das Spiel verdeutlicht, dass trotz der als sicher geltenden Hash-Funktion SHA256, aufgrund semantischer Korrelationen zwischen den Wörtern Rückschlüsse auf das ursprüngliche Urbild möglich sind; im gezeigten Beispiel wurde das geheime Wort sogar erfolgreich erraten. Der Pico 2 berechnet Hashes deutlich schneller und verbraucht dabei weniger Energie. Darüber hinaus illustriert das Spiel, dass Eingaben variabler Länge in einen Hash fester Länge überführt und in einer Hashtabelle gespeichert werden. Die Suche in dieser Hashtabelle erfolgt ohne Kollisionen in O(1), was sie besonders effizient für Systeme mit begrenzten Ressourcen wie Mikrocontroller macht.

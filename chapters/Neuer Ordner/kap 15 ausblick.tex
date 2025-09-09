@@ -1,0 +1,36 @@
+\chapter{Ausblick}
+Das Projekt hat sich als Erfolg erwiesen. Es bietet eine Basis zur Überwachung der Wohnung und zur Verbesserung des Energieverbrauchs. Das System kann erweitert und verbessert werden. Nachfolgend werden einige sinnvolle Erweiterungen genannt.
+\section{Stromsparende Maßnahmen}
+Der Quellcode des MQTT-Clients könnte noch detaillierter analysiert werden, sodass noch mehr Akku-Kapazität eingespart und eine noch längere Sensor-Laufzeit erreicht werden kann.\\
+\\
+Der Server könnte durch Sessions erweitert werden, sodass die MQTT-Clients weniger CONNECT Pakete versenden müssen.\\
+\\
+Die Schaltung könnte auf eine kleinere Platine entworfen werden, sodass nur die äußerst notwendigen Komponenten verwendet und Platz sowie Kapazität eingespart werden können.\cite{RAS22b}\\
+\\
+Die Stromversorgung könnte über Super-Kondensatoren erfolgen, welche über eine Solarzelle oder mechanischen Einfluss aufgeladen werden.\\
+\\
+Der Raspberry Pico könnte mit anderen Mikrocontrollern verglichen werden. Hierbei sind insbesondere die Mikrocontroller von Espressif und die Unterstützung von ESP-NOW erwähnenswert, wodurch eine effizientere Verbindung zum WLAN ermöglicht wird.  \cite{Esp23}\\
+\\
+Es könnten andere Software-Lösungen im Bezug auf den Stromverbrauch verglichen werden. Erwähnenswert ist hier die Firmware Tasmota für den Mikrocontroller ESP8266, die auch ESP-NOW unterstützt.\cite{Ste23}
+\section{Weitere Sensoren}
+Der Pico besitzt einen internen Temperatur-Sensor, mit dem die Außentemperatur am Fenster gemessen werden könnte.\\
+\\
+Da die Wohnung eine Gas-Therme besitzt, wäre ein CO-Sensor als sinnvolle Erweiterung denkbar. Es wurde bereits der Sensor MQ-7 erfolgreich mit dem Mikrofon-Beispiel aus den pico-examples Repository getestet. Die MQTT-Implementierung fehlt jedoch.\cite{Han23}
+\section{Sicherheit}
+Das System könnte zu einer Alarmanlage erweitert werden. Ein RFID Tag oder Pinpad an der Wohnungstür könnte zum Aktivieren / Deaktivieren des gesamten Systems verwendet werden.\\
+\\
+Für InfluxDB könnten separate API-Tokens für Telegraf und Grafana verwendet werden.\\
+\\
+Die MQTT-Clients könnten durch Benutzername und Passwort authentifiziert werden.\\
+\\
+Die Verbindung zum MQTT-Server könnte per TLS verschlüsselt erfolgen. Ein Reverse-Proxy könnte die Verbindung zum Webinterface mit einem zentralen SSL-Zertifikat absichern.
+\section{MQTT Server erweitern}
+Sollte das System zu einer Alarmanlage erweitert werden, könnte durch QoS 2 der Versand und die Deduplizierung sichergestellt werden.\\
+\\
+Der MQTT-Server könnte so erweitert werden, dass dynamische Nachrichtenlängen unterstützt werden. Dies wäre eine Grundvoraussetzung für den Betrieb von Sensoren mit unterschiedlichen Datentypen und Datenlängen.\\
+\\
+Die Konfigurationseinstellungen könnten über eine  Konfigurationsdatei verwaltet werden. Weitere Konfigurationsoptionen könnten implementiert werden.\\
+\\
+Die Spezifikation von MQTT 3.1.1 könnte mit der Version 5 verglichen und eine sinnvolle Implementierung evaluiert werden.\\
+\\
+Die Software könnte als Debian-Paket über ein Repository zur Verfügung gestellt werden.

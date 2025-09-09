@@ -1,0 +1,229 @@
+\chapter{Funktionsweise}
+In diesem Kapitel wird die Funktionsweise kryptografischer Hash-Funktionen dargestellt. Zunächst werden die grundlegenden Eigenschaften erläutert, bevor zentrale Sicherheitsanforderungen wie Preimage Resistance, Second Preimage Resistance und Collision Resistance sowie typische Angriffsszenarien, etwa das Geburtstagsparadoxon, behandelt werden. Anschließend folgt eine Betrachtung der gängigsten Hash-Algorithmen, die in der Praxis breite Anwendung finden. Den Abschluss bildet ein Ausblick auf zukünftige Entwicklungen und mögliche Erweiterungen im Bereich kryptografischer Hash-Funktionen.
+\section{Grundlegende Eigenschaften}
+Eine Hash-Funktion bildet Daten beliebiger Länge auf einen kurzen String fester Länge ab, den Hash. Aus dem Hash dürfen die ursprünglichen Daten nicht zurückgewonnen werden. Schon kleinste Änderungen in den Eingabedaten führen zu einem völlig anderen Hash – dem sogenannten Avalanche-Effekt. Es wird kein Schlüssel verwendet.
+
+Hashes sind in der Regel deutlich kürzer als die ursprünglichen Daten. Dadurch können darauf aufbauende kryptografische Verfahren schneller arbeiten, da sie weniger Informationen verarbeiten müssen. Die Kürze hat jedoch eine Folge: Verschiedene Eingaben können denselben Hash erzeugen. Dieses Problem erklärt das Pigeonhole-Prinzip: Gibt es mehr mögliche Eingaben als Hashwerte, teilen sich zwangsläufig mehrere Eingaben denselben Hash. Ein solcher Fall wird als Kollision bezeichnet.
+
+Paar zitieren, aber erst mal die Latex Fehler bereinigen.
+
+\begin{itemize}
+  \item Paar Understandng Cryptography.\\
+  \url{https://doi.org/10.1007/978-3-662-69007-9_11}
+\end{itemize}
+
+Paar zusammenfassung Buch mit Markierungen:
+- Hashfunktionen erstellen aus einer Nachricht beliebiger Länge einen String statischer Länge, welcher auch Hash genannt wird.
+- Der Hash repräsentiert die Nachricht eindeutig.
+- Hashfunktionen haben keinen Schlüssel.
+- Ein SHA256 Hash einer 20 MB Nachricht wäre somit nur 256 bit groß. 
+- Da der Hash, sofern die Nachricht größer ist, kleiner ist, werden weniger Daten übertragen. Aufbauende kryptografische Funktionen sind dadurch schneller, da weniger Daten verarbeitet werden müssen. Der Speicherplatz in Datenbanken ist wesentlich geringer.
+- Digitale Signaturen erfordern eine statische Länge der Eingangsdaten. Sind die Eingangsdaten größer, müssen sie in Blöcke aufgeteilt werden, wodurch neue Angriffsszenarien entstehen. Die Nachricht kann manipuliert werden, indem einzelne Blöcke neu angeordnet, gelöscht oder ersetzt werden. Im letzteren Fall wird versucht, für eine anderen Block dieselbe Signatur zu erzeugen und diesen dann auszutauschen. 
+- Mathematisch bildet eine Funktion h eine Eingabe dynamischer Länge auf eine Ausgabe statischer Länge ab. $$ h: { 0, 1 } ^* --> { 0, 1} ^n $$
+- Eine minimale Veränderung der Eingabedaten führt zu einem anderen Hash, was auch Avalanche Effekt genannt wird.
+- Innerhalb einer Hashfunktion werden die Daten blockweise komprimiert.
+- Indirekt können auch Blockcipher wie AES können als Hashfunktion verwendet werden, indem die Eingabedaten in Blöcke aufgeteilt und der Blockcipher zugeführt werden. Der Schlüssel wird inital vorgegeben und ist öffentlich bekannt. Die zweite Iteration verwendet als Schlüssel das Chiffrat der ersten Iteration. Einige Varianten sind die Matyas-Meyer-Oseas-, Davies-Meyer-, Miyaguchi-Preneel- und Hirose-Hash-Funktionen. Die hier nicht weiter beschrieben wird. (Formel aus Seite 347 und 348 einfügen.
+- In dieser Arbeit werden die gängisten dedizierten Hash-Funktionen beschrieben.
+\section{Sicherheitsanforderungen}
+Da Hashfunktonen keine Schlüssel verwenden, müssen zusätzliche Sicherheitsanforderungen erfüllt sein. 
+
+Die Preimage Resistance stellt sicher, dass ein Hash nicht mehr auf eine Nachricht abgeleitet werden kann, was auch Einwegfunktion genannt wird. Es soll also nicht möglich sein, $$ h^(-1)(z) = x $$ zu berechnen.
+
+Die Second Preimage Resistance stellt sicher, dass zu einer gegebenen Nachricht nicht eine zweite mit dem selben Hash gefunden werden kann. Es soll also nicht möglich sein, $$ x_1 != x_2 $$ zu finden die den selben Hash $$ h(x_1) = h(x_2) = z_2 $$ erzeugt.
+
+Die Strong Preimage Resistance stellt gleiches sicher wie die Second Preimage Resistance mit dem Unterschied, dass die Nachrichten nicht vorgegeben sind sondern beliebig gewählt werden können.
+\section{Angriffsszenarien}
+\subsection{Schubfachprinzip}
+Das Schubfachprinzip beschreibt, dass bei beispielsweise 100 Vogelhäuser und 101 Vögeln mindestens ein Häuschen doppelt belegt wird. Sind die Eingabedaten größer als der Hash, so sind bei den Eingabedaten auch mehr Permutationen möglich. Bei einem Hash können die vollständigen Permutationen der Eingabedaten nicht vollständig abgebildet werden. Das folgende Beispiel verdeutlicht das. Als Eingabedaten soll ein Zeichen lower-case a-z dienen. Der Hash soll durch eine Ziffer 0-9 repräsentiert werden. Die Eingabedaten haben also 26 Möglichkeiten / Buchstaben, der Hash jedoch nur 10 Ziffern. Zwangsläufig werden unterschiedliche Eingabedaten den selben Ziffern zugeordnet, was auch Kollosion genannt wird. Hashfunktionen sollten daher gegen Kollosionen ein angemessenes Maß an Sicherheit bieten. Dies wird erreicht, indem die Länge des Hashs vergrößert wird, sodass Kollosionen nur in einer akzeptablen Zeit gefunden werden können. Die übliche Bitstärke ist 128 Bit. 
+\subsection{Geburtstags Paradoxon}
+Das Geburtstagsparadoxon belegt, dass bei 23 Personen bereits eine Wahrscheinlichkeit von etwa 50 \% besteht, dass davon zwei Personen am selben Tag Geburtstag haben. Übertragen auf Hashfunktionen entspricht eine Person dem Urbild, die Geburtstage den Hashwerten, die 365 Tage dem Wertebereich einer Hashfunktion und der selbe Geburtstag einer Kollosion. Mit der folgenden Formel kann die Wahrscheinlichkeit dass keine Kollosion existiert berechnet werden. Dabei ist n die Bitstärke und t die Anzahl der verschiedneen Eingaben der Hashfunktion.
+
+$$ P(\text{no collision}) = \prod_{i=1}^{t-1} \left(1 - \frac{i}{2^n}\right) $$
+
+Die Wahrscheinlichkeit kann mit der folgenden Funktion approximiert werden:
+
+$$ t \approx 2^{(n+1)/2} \sqrt{ \ln\left( \frac{1}{1 - \lambda} \right) } $$
+
+Angewendet auf eine Hashfunktion mit 256 bit, reichen 128 Bit schon aus für eine Wahrscheinlichkeit von ~ 50\%.
+
+$$ t \approx 2^{\frac{256}{2}} \sqrt{\ln \left(\frac{1}{1 - 0{,}5}\right)} = 2^{128} \sqrt{\ln(2)} $$
+\section{SHA1}
+SHA-1 und SHA-2 basieren auf der Merkle Damgard Konstruktion. 
+
+- es gibt attacken, die eine höhere Wahrscheinlichkeit für Kollisionen als die Birthday Attacke haben.
+
+SHA-1 wurde von der NSA entworfen und ist die erste von der NIST offiziell ausgewählte Hashfunktion. SHA-1 basiert auf einer Blockchiffre. Die Daten werden in Blöcke aufgeteilt und einer Kompressionsfunktion zugeführt. Das Ergebnis nach allen Blöcken ist dann der Hash. SHA-1 hat eine hohe Anfälligkeit für Kollosionen und gilt als unsicher. Dennoch wird die Hashfunktion noch verwendet. In manchen Fällen kann es Sinnvoll sein, SHA-1 für neue Anwendungen zu verwenden, sofern die Geschwindigkeit und die zeitliche Gültigkeit des Hashes akzeptabel sind. Bis vor kurzem war es noch üblich, SHA-1 für das Merkmal XXX in X509 Zertifikaten zu verwenden.
+\section{SHA-2}
+SHA-2 ist eine Weiterentwicklung von SHA-1. Es werden andere Bitstärken unterstützt, die als sicher gelten und je nach verwendeter Umgebung auch die Flexibilität verschiedener Blockgrößen bieten.
+\section{SHA-3}
+SHA-3 basiert auf der Sponge Konstruktion.
+
+Keccak ist anders aufgebaut als SHA-1 und SHA-2. 
+- Absorb (Aufsaugen) and Squeeze (Ausquetschen)
+- Der Status wird mit einem 3 dimensionalen Vector als Würfel dargestellt.
+- Im WÜrfel wird zwischen Zeilen, Spalten und Wörtern unterschieden, wobei letzteres eine Spalte zwischen der x und z-Achse entspricht.
+- Die Daten werden Blockweise eingelesen. Der letzte Block wird gepaddet.
+- Dadurchh wird der Statuswürfel nach und nach verändert.
+\section{Argon2}
+\section{Blake2 mit Argon2}
+\section{Tiger}
+Die Hashfunktion Tiger wurde 1995 von Ross Anderson und Eli Biham veröffentlicht. Der Hashwert ist standardmäßig 192 Bit lang, alternativ existieren Varianten mit 160 oder 128 Bit. Intern werden drei vordefinierte 64-Bit-Kettenvariablen verwendet, die in drei Runden modifiziert werden.
+
+Jeder dieser Runden werden jeweils 64 Byte übergeben: in der ersten Runde direkt aus dem Urbild, in den beiden folgenden Runden aus einer sogenannten Key-Schedule-Funktion. Als Eingabe der ersten Key-Schedule-Funktion dienen dieselben 64 Byte des Urbildes; die zweite erhält das Ergebnis der ersten.
+
+Die Key-Schedule-Funktionen verwenden typische Operationen der Bitmanipulation und Hashfunktionstechnik, um die Daten weiter zu transformieren. Innerhalb jeder der drei Runden werden acht Teilrunden durchgeführt. Dabei wird der 64-Byte-Block in acht Teilblöcke zu je 8 Byte aufgeteilt und durch weitere Operationen sowie vier vordefinierte Substitutionsboxen (S-Boxen) verarbeitet.
+
+Der letzte Urbildblock wird durch Padding auf 64 Byte aufgefüllt. Wenn der verbleibende Nachrichtenrest kleiner als 64 Byte ist, wird ein neuer Block erzeugt. Tiger wurde gezielt für eine effiziente Umsetzung auf 64-Bit-Prozessoren entwickelt.
+\section{Deep Hashing}
+Beim Deep Hashing wird ein binärer Vektor fester Länge erzeugt, der zusammen mit den Originaldaten in einer Datenbank gespeichert werden kann. Dadurch lassen sich nicht nur ähnliche Daten (über die Hamming-Distanz), sondern auch die Originaldaten selbst gezielt abrufen. Ähnliche Hashes bilden dabei Cluster, die konzeptionell mit Clustern in einer Self-Organizing Map (SOM) vergleichbar sind.
+In einer SOM hingegen wird der hochdimensionale Datenraum auf 2–3 Dimensionen abgebildet, wobei deutlich mehr Entropie verloren geht. Das erschwert eine präzise Unterscheidung ähnlicher Datensätze, da verschiedene Merkmale in der Projektion vermischt werden können.
+Deep Hashes bewahren mehr relevante Information und erlauben flexiblere Vergleiche zwischen Datensätzen, ohne dass unerwünschte (irrelevante) Features in die Nähebeziehungen eingehen, wie es bei einer SOM durch die starke Kompression der Fall sein kann.
+\section{Post-Quantum-Kryptografie}
+
+RSA wird bis heute häufig zur Erstellung digitaler Signaturen verwendet. Es basiert auf dem Faktorisierungsproblem, welches mit der Hilfe von Quantencomputern mit dem Shor-Algorithmus schneller als mit herkömmlichen Computern berechnet werden kann. Dadurch wird die Sicherheit von RSA in Frage gestellt. (Quelle angeben). Das Ziel der Post Quantum Kryptografie ist Verfahren zu entwickeln, die gegen Quantencomputer resistent sind. Im Bereich der digitalen Signaturen wird dazu die Einweg-Eigenschaft von Hash-Funktionen verwendet. Da sich aus einem Hashwert das ursprüngliche Eingabedatum praktisch nicht rekonstruieren lässt, gelten Hash-Funktionen als Einwegfunktionen. Im Jahr 1979 wurde von Lesli Lamport die Lamport-Diffie One-Time Signatur veröffentlicht, welche auf Hash-Funktionen basiert.
+
+Bei einer LD-OTS ist für jedes Bit der Daten und deren Bitzustand ein Hashwert vorgesehen. Die Hashwerte werden vorab anhand von Zufallsdaten generiert und stellen in der Gesamtheit den privaten Schlüssel dar. Dieser wird erneut gehasht und stellt den öffentlichen Schlüssel dar. Aufgrund der Einwegeigenschaft von Hash-Funktionen kann vom öffentlichen Schlüssel nicht mehr der private Schlüssel abgeleitet werden. Die Einwegeigenschaft ersetzt also das Faktorisierungsproblem beim RSA Verfahren. Die Bitzustände der Daten bilden auf Basis der Indexierung vom privaten Schlüssel eine Teilmenge. Diese Teilmenge wird als Signatur zusammen mit den Daten und den öffentlichen Schlüssel an den Empfänger versendet.
+
+Der Empfänger hasht zunächst die Signatur. Aus der Teilmenge vom privaten Schlüssel entsteht eine vorab angenommene Teilmenge des öffentlichen Schlüssels. Die Bitzustände der Daten bilden auf Basis der Indexierung vom öffentlichen Schlüssel die Teilmenge des öffentlichen Schlüssels. Die angenommene Teilmenge des öffentlichen Schlüssels wird mit der tatsächlichen Teilmenge des öffentlichen Schlüssels verglichen. Bei Übereinstimmung ist die Nichtabstreitbarkeit, Authentizität und Integrität gegeben.
+
+Das Verfahren sieht vor, dass die Schlüssel nur ein einziges Mal verwendet werden darf. Dies ist daher wichtig, da die Signatur eine Teilmenge des privaten Schlüssels darstellt. Werden mehrfach unterschiedliche Daten mit den selben Schlüssel signiert, so kann ein Angreifer aus den veröffentlichten Teilmengen neue Signaturen für Nachrichten mit bereits verwendeten Bitkombinationen rekonstruieren. 
+
+Die LD-OTS Signaturen erfordern für jeden Bitzustand der Daten einen eigenen Hashwert. Daraus berechnet sich die Grösse vom privaten und öffentlichen Schlüssel. Da dies in der Praxis schnell zu sehr grossen Schlüsseln führt, ist es üblich Daten vorab zu hashen. Ein Hash wie SHA-256 reduziert z.B. ein 20 MB großes PDF auf 256 Bit, die dann als Eingabebits für die LD-OTS dienen.
+
+Beispiel:
+
+\begin{align*}
+\text{Signaturgröße} &= 256\ \text{Bits (Hash der Nachricht)} \\
+&\times 2\ \text{(Bitzustände)} \\
+&\times 256\ \text{Bits (Hashgröße)} \\
+&= 131072\ \text{Bit} = 16{,}384\ \text{Byte} = 16\ \text{KB}
+\end{align*}
+
+Das folgende Beispiel zeigt das Verfahren mit einer Nachricht, die zwei Bits lang ist. Es existieren also $2^2$ mögliche Zustände, zu denen zunächst Zufallszahlen, aus jeder Zufallszahl ein Hash und aus jedem Hash erneut ein Hash gebildet wird. Die Gesamtmenge aus ersten Hashen bilden die PrivKeys und aus dem zweiten Hashen die PubKeys. Ein Index [BitNr.][BitZustand] erleichtert die Zuweisung zu den Daten.
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+\textbf{Index} & \textbf{Zufallszahl} & \textbf{SHA256(Zufallszahl) = PrivKey} & \textbf{SHA256(PrivKey) = PubKey} \\
+\hline
+\texttt{[0][0]} & 48291  & 7e8f... & d31a... \\
+\texttt{[0][1]} & 91375  & 3bfb... & 9de7... \\
+\texttt{[1][0]} & 57023  & 4c68... & b687... \\
+\texttt{[1][1]} & 10638  & 050b... & 3400... \\
+\hline
+\end{tabular}
+\end{center}
+
+Möchte der Sender die Daten (0, 1) versenden, so weist entsprechend den Index zu und erhält die Signatur aus der Teilmenge vom PrivKey:
+
+\begin{center}
+\begin{tabular}{|c|c|}
+\hline
+\textbf{Index} & \textbf{Signatur (PrivKey)} \\
+\hline
+[0][0] & 7e8f... \\
+\texttt{[1][1]} & 050b... \\
+\hline
+\end{tabular}
+\end{center}
+
+Er versendet die Signatur, den vollständigen PubKey und die Daten an den Empfänger.
+
+Der Empfänger bildet aus den empfangenen Daten (0, 1) anhand dem Index die Teilmenge vom PubKey:
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+\textbf{Index} & \textbf{Signatur} & \textbf{SHA256(Signatur)} & \textbf{PubKey-Eintrag} \\
+\hline
+\texttt{[0][0]} & 7e8f... & d31a... & d31a... \\
+\texttt{[1][1]} & 050b... & 3400... & 3400... \\
+\hline
+\end{tabular}
+\end{center}
+
+Er hasht die Teilmenge vom PrivKey und vergleicht die Werte.
+
+Index.	Signatur	SHA256(Signatur)	Teilmenge PubKey
+[0][0]	d31a...		7e8f... 			7e8f...
+[1][1]	3400...		050b...				050b...
+
+Er vergleicht die Werte, die in diesem Beispiel identisch sind und daher die Integrität, die Authentizität und die Nichtabstreitbarkeit bestätigt wird.
+
+Effizientere Varianten wie die Winternitz One-Time Signature (W-OTS) nutzen „Chaining“-Techniken, sodass pro Signatur weniger Hashwerte benötigt werden und der Speicherbedarf im Vergleich zur klassischen LD-OTS reduziert ist. Als Alternative zu Hashfunktionen können schnelle mathematische Einwegfunktionen wie die Rabin-Funktion verwendet werden, was die Geschwindigkeit erhöht. Ansätze wie das Merkle Signature Scheme (MSS) ermöglichen die Mehrfachverwendung von Schlüsseln, indem viele einzelne One-Time Schlüsselpaare in einem Hash-Baum zusammengefasst werden. Das NIST hat die Verfahren Extended Merkle Signature Scheme (XMSS) und Leighton-Micali Signature Scheme (LMS) als digitale Signaturen für Post-Quantum-Kryptografie ausgewählt. Beide basieren auf den Prinzipien von One-Time-Signaturen und Hash-Bäumen und ermöglichen eine effiziente und sichere Mehrfachverwendung von Schlüsseln. Eine detaillierte Betrachtung dieser Ansätze liegt außerhalb des Umfangs dieser Arbeit.
+
+\begin{itemize}
+  \item Lamport, Leslie. \textit{Constructing Digital Signatures from a One-Way Function}.\\
+  \url{https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/Constructing-Digital-Signatures-from-a-One-Way-Function.pdf}
+  
+  \item Shor, P.W. (1997). \textit{Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer}. SIAM Journal on Computing.
+  
+  \item Hülsing, Andreas. (2013). \textit{W-OTS+: Shorter Signatures for Hash-Based Signature Schemes}. In: International Workshop on Post-Quantum Cryptography (PQCrypto). Springer.\\
+  \url{https://eprint.iacr.org/2013/508.pdf}
+  
+  \item Rabin, Michael O. (1979). \textit{Digitalized Signatures and Public-Key Functions as Intractable as Factorization}. MIT Laboratory for Computer Science Technical Report.\\
+  \url{https://people.csail.mit.edu/rivest/Rabin79.pdf}
+
+  \item Merkle, Ralph C. (1989). \textit{A Certified Digital Signature}. In: Advances in Cryptology — CRYPTO ’89 Proceedings, Lecture Notes in Computer Science, vol 435. Springer.\\
+  \url{https://doi.org/10.1007/0-387-34805-0_32}
+  
+  \item NIST. \textit{eXtended Merkle Signature Scheme (XMSS)}. NIST FIPS 2020.\\
+  \url{https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.2020.pdf}
+
+  \item NIST. \textit{Leighton-Micali Signature (LMS)}. NIST FIPS 2021.\\
+  \url{https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.2021.pdf}
+\end{itemize}
+
+Statefull: LMS, XMSS 
+Stateless: SPHINCS5+
+
+Merkle Trees
+- store now decrypt later
+- QC haben flüchtige Zustände zwischen 0 und 1 und können daher mehr Statuszustände speichern qubit
+- dadurch ist mehr Parallelität möglich
+- zwei amplituden alpha und beta
+- zwei bit können einen status 00 01 10 11 sepeichern
+- zwei qubits können alle 4 status werte von den zwei bits gleichzeitig halten
+- 2 qubits also 4 werte speichern
+- 3 qubits also 8 werte speichern und wo weiter
+- Generell: n-bit register hält einen status, n-qubit register $ 2^n $ status gleichzeitig
+- govers findet in einer unsortierten db in square(N) wobei eine konventionelle suche N braucht. also ist QC viel schneller, aufgrund der parallelität
+- die parallelität wird über superposition erreicht
+- grovers braucht bei einer known-plaintext attacke gegen aes 128 nur $ \sqrt{2^128} ~ 2^64 $ schritte. wobei ein konventioneller computer $ 2^128 $ braucht. 
+- aus diesen gründen wurden damals schon aes 192 und 256 entworfen. durch die erhöhung der bit stärke ist dauert die known plaintext attacke auch auf quantum computer länger
+- peter shor hat den shor algorithmus erfunden, der asymmetrische verfahren welche auf faktorisierungs komplexität ausgelegt sind, schneller berechnen kann
+- früher wurde davon ausgegangen, dass die faktorisierungsprobleme nicht in einer kurzen zeit berechnet werden können und galten daher als sicher
+- heute stellt der shor algorithmus ein risiko dar für asymmetrische verfahren. auch elliptische kurven die z.b. bei dhke benutzt werden, sind betroffen.
+- aufgrrund der fehler beim auslesen der statusbits und der felenden skalierbarkeit von qc ist ein large scale attacke vor 10 - 20 jahren unwahrscheinlich
+- ein risiko stellt store now decrypt later dar, daher werden schon seit längerer zeit post-q crypto eingesetzt
+- NP complete probleme wie (trav sales man) könnten eine basis für pqc asymmetrische systeme sein. dafür muss aber sichergestellt sein, dass die basis tatsächlich np-complete ist. 1978 hat shair den merklehellmann knapsack geknackt, obwohl knapsack np complete ist
+McEliece ist ein anderer algro, der scheinbar brauchbar ist
+- auf seite 384 stehen weitere algos, aber ich muss darüber ja nicht schreiben. ab hier sollte ich so langsam auf hash based pqc eingehen.
+- seite 430, lamport diffie one etime signature, winternitz one time signature
+- pqc mit hash funktionen werden für digitale signaturen verwendet.
+
+
+
+\section{Zukünftige Algorithmen}
+
+% 1 9/20 integritätsprüfung (keyless hash)
+% 1 10/20 authentifizierung (keyed hash)
+% 1 11/20 digialte Signaturen
+% 1 12/20 passwort hashing
+% 1 13/20 blockchain
+% 1 14/20 embedded systems
+
+\section{Testen der Hashfunktion}
+Die NIST hat Tests für die gängisten HASH-Algorithmen standardisiert. Viele Implementierungen verwenden die Daten der Testvektoren und vergleichen die Ausgabe-Hashes. So auch beim Raspberry Pi Pico 2 W SDK: 
+
+\begin{itemize}
+    \item \url{https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/secure-hashing}
+    \item \url{https://github.com/raspberrypi/pico-examples/blob/master/sha/sha256/hello_sha256.c} Zeile 57--80
+\end{itemize}
+
+ Zeile 57 - 80. In der Pico Implementierung kann der DMA aktiviert und deaktiviert werden. Der NIST-Test zeigte die folgende Performance auf dem Raspberry Pico 2 W:
+Time for sha256 of 1M bytes without DMA 25ms
+Time for sha256 of 1M bytes with DMA 32ms
+
+\section{Unkeyed vs. Keyed Hashing}
+Hashfunktionen sind in der Regel öffentlich bekannt, sodass prinzipiell jeder beliebige Hashwerte erzeugen kann. Sie können jedoch auch in Konstrukten eingesetzt werden, die zusätzlich einen geheimen Schlüssel verwenden. In diesem Fall bleibt die Hashfunktion zwar öffentlich bekannt, doch der Schlüssel verhindert, dass beliebige Personen identische Authentifizierungswerte berechnen können. Ein bekanntes Verfahren dieser Art ist HMAC, das im Kapitel Anwendungen detaillierter erläutert wird.

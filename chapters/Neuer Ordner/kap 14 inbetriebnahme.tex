@@ -1,0 +1,25 @@
+\chapter{Inbetriebnahme}
+Damit die Fensterrahmen nicht beschädigt werden, wurden die Schließkontakte und der Pico mit Powerstrips befestigt. Die Abbildung 14.1 zeigt die Montage.
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/inbetriebnahme.pdf}
+ \caption{Inbetriebnahme: Montage Fenster}
+ \label{a1}
+\end{figure}\\
+Es hat sich herausgestellt, dass die Fenster im Sommer über eine längere Zeit geöffnet sein können. Für diesen Fall wurde nachträglich eine Zusatzfunktion implementiert, sodass der Pico bei geöffnetem Fenster manuell in den Dormant Modus versetzt werden kann. Dazu muss innerhalb der ersten zwei Sekunden der BOOTSEL Taster gedrückt werden. Wird dieser für 2 Sekunden gehalten, so blinkt die LED des Picos zwei Mal in kurzen Abständen und der Dormant Modus wird aktiviert. Erst danach wird der Modus zum Einstellen der Topic-ID gestartet. Wird kein DS3231 angeschlossen, verbleibt der Pico bis zum Schließen des Fensters im Dormant Modus. Durch das ursprüngliche Gehäuse befand sich der BOOTSEL Taster auf der linken Seite zur Wand und war schlecht erreichbar. Es wurde eine zusätzliche Unterseite gedruckt, die Platz für das BMS und die Dupond Kabel schafft. Dadurch konnte das Gehäuse so montiert werden, dass sich SWD-Pins, die LED und der Button auf der Vorderseite befinden und leicht erreicht werden können.\\
+\\
+Die Abbildung 14.2 zeigt den Pico mit dem erweiterten Gehäuse.\\
+\\
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/inbetriebnahme3.pdf}
+ \caption{Inbetriebnahme: Erweiterung Gehäuse BMS}
+ \label{a1}
+\end{figure}\\
+Das Gehäuse vom Raspberry Pi 3b wurde mit der Wand verschraubt. Der DHT22 und die Pi Camera, welche in Zukunft verwendet werden soll, wurden mit Powerstrips befestigt. Erwähnenswert ist dabei, dass der DHT22 etwas vom Raspberry Pi entfernt ist und dass durch die Powerstrips kein direkter Kontakt zur Wand besteht. Dadurch werden die Temperatur-Daten weniger verfälscht. Der HDMI Ausgang ist zwar deaktiviert, dennoch ist ein Monitor angeschlossen, der im Notfall verwendet werden kann. Die Abbildung 14.3 zeigt die Montage neben der Eingangstür im Wohnzimmer.  
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/inbetriebnahme2.pdf}
+ \caption{Inbetriebnahme: Montage Pi 3b}
+ \label{a1}
+\end{figure}

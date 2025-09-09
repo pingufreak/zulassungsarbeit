@@ -1,0 +1,49 @@
+\chapter{Alarmierung mit Grafana und Telegram}
+Es soll eine Nachricht per Telegram versendet werden, falls ein Fenster geöffnet oder die Ladespannung kritisch wird. Die Konfiguration erfolgte anhand der offiziellen Dokumentation und wird nachfolgend beschrieben. \cite{Gra23a}
+\section{Telegram}
+Die Abbildung 12.1 zeigt das Erstellen eines neuen Chatbots über den Hilfsbot mit dem Namen BotFather.
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/telegram2.pdf}
+ \caption{Alarmierung: Telegram Chatbot anlegen}
+ \label{a1}
+\end{figure}\\
+Danach muss ein neuer Gruppenchat erstellt und die ID über den Hilfsbot IDBot ermittelt werden. Die Abbildung 12.2 zeigt die Vorgehensweise.
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/telegram3.pdf}
+ \caption{Alarmierung: Telegram Gruppenchat}
+ \label{a1}
+\end{figure}
+\section{Grafana}
+In Grafana muss zunächst unter dem Bereich Alerting eine Alert Rule angelegt werden. Die Abbildung 12.3 zeigt die Alert Rule mit der Influx-Abfrage.
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/telegram1.pdf}
+ \caption{Alarmierung: Grafana Alert Rule}
+ \label{a1}
+\end{figure}
+\\
+Die Abbildung 12.4 zeigt die Notification Policy. Da Telegram für alle Benachrichtigungen verwendet werden soll, werden keine Matching Labels verwendet. 
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/telegram4.pdf}
+ \caption{Alarmierung: Grafana Notification Policy}
+ \label{a1}
+\end{figure}
+\\
+Nach Öffnen des Fensters mit dem Topic t/1 wurde eine Benachrichtigung an Telegram versendet. Die Abbildung 12.5 zeigt diese Nachricht.
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/telegram5.pdf}
+ \caption{Alarmierung: Telegram Benachrichtigung}
+ \label{a1}
+\end{figure}
+\\
+Die Abbildung 12.6 zeigt alle Benachrichtigungen, die nach dieser Vorgehensweise konfiguriert worden sind.
+\begin{figure}[h]
+ \centering
+ \includegraphics[width=1\textwidth]{images/telegram6.pdf}
+ \caption{Alarmierung: Grafana Alarm-Status}
+ \label{a1}
+\end{figure}

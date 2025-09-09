@@ -1,0 +1,131 @@
+%%%%%%%%%%%%%%%%%%% vorlage.tex %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% LaTeX-Vorlage zur Erstellung von Projekt-Dokumentationen
+% im Fachbereich Informatik der Hochschule Trier
+%
+% Basis: Vorlage svmono des Springer Verlags
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[envcountsame,envcountchap, deutsch]{i-studis}
+\usepackage[utf8]{inputenc}
+\usepackage{tabularx}
+\usepackage{makeidx}         	% Index
+\usepackage{multicol}        	% Zweispaltiger Index
+%\usepackage[bottom]{footmisc}	% Erzeugung von Fu�noten
+
+%%-----------------------------------------------------
+%\newif\ifpdf
+%\ifx\pdfoutput\undefined
+%\pdffalse
+%\else
+%\pdfoutput=1
+%\pdftrue
+%\fi
+%%--------------------------------------------------------
+%\ifpdf
+\usepackage[pdftex]{graphicx}
+\usepackage{epstopdf}
+\usepackage[pdftex,plainpages=false]{hyperref}
+%\else
+%\usepackage{graphicx}
+%\usepackage[plainpages=false]{hyperref}
+%\fi
+
+%%-----------------------------------------------------
+\usepackage{color}				% Farbverwaltung
+%\usepackage{ngerman} 			% Neue deutsche Rechtsschreibung
+\usepackage[english, ngerman]{babel}
+
+%%-----------------------------------------------------
+% Unterscheidung für Umlaute Windows-Mac
+%%-----------------------------------------------------
+
+%\usepackage[latin1]{inputenc} 	% Ermöglicht Umlaute-Darstellung
+\usepackage[utf8]{inputenc}  	% Ermöglicht Umlaute-Darstellung unter Linux (je nach verwendetem Format)
+\usepackage{booktabs}			% Ermöglicht ein Ersatz für hline in Tabellen, sieht besser aus
+
+%-----------------------------------------------------
+\usepackage{listings} 			% Code-Darstellung
+\lstset
+{
+	basicstyle=\scriptsize, 	% print whole listing small
+	keywordstyle=\color{blue}\bfseries,
+								% underlined bold black keywords
+	identifierstyle=, 			% nothing happens
+	commentstyle=\color{red}, 	% white comments
+	stringstyle=\ttfamily, 		% typewriter type for strings
+	showstringspaces=false, 	% no special string spaces
+	framexleftmargin=7mm, 
+	tabsize=3,
+	showtabs=false,
+	frame=single, 
+	rulesepcolor=\color{blue},
+	numbers=left,
+	linewidth=146mm,
+	xleftmargin=8mm
+}
+\usepackage{textcomp} 			% Celsius-Darstellung
+\usepackage{amssymb,amsfonts,amstext,amsmath}	% Mathematische Symbole
+\usepackage[german, ruled, vlined]{algorithm2e}
+\usepackage[a4paper]{geometry} % Andere Formatierung
+\usepackage{bibgerm}
+\usepackage{array}
+\hyphenation{Ele-men-tar-ob-jek-te  ab-ge-tas-tet Aus-wer-tung House-holder-Matrix Le-ast-Squa-res-Al-go-ri-th-men} 		% Weitere Silbentrennung bei Bedarf angeben
+\setlength{\textheight}{1.1\textheight}
+\pagestyle{myheadings} 			% Erzeugt selbstdefinierte Kopfzeile
+\makeindex 						% Index-Erstellung
+
+
+%--------------------------------------------------------------------------
+\begin{document}
+%------------------------- Titelblatt -------------------------------------
+\title{Funktionsprinzip und Anwendungen von Hashing-Verfahren: \\ HashGame mit dem Raspberry Pi Pico}
+\project{Zulassungsarbeit zum Master-Fernstudium}
+%--------------------------------------------------------------------------
+\supervisor{Titel Vorname Name} 		% Betreuer der Arbeit
+\author{Martin Fandel}							% Autor der Arbeit
+\address{Trier,} 							% Im Zusammenhang mit dem Datum wird hinter dem Ort ein Komma angegeben
+\submitdate{30.09.25} 				% Abgabedatum
+%\begingroup
+%  \renewcommand{\thepage}{title}
+%  \mytitlepage
+%  \newpage
+%\endgroup
+\begingroup
+  \renewcommand{\thepage}{Titel}
+  \mytitlepage
+  \newpage
+\endgroup
+%--------------------------------------------------------------------------
+\frontmatter 
+%--------------------------------------------------------------------------
+
+
+\input{chapters/Kurzfassung}
+\tableofcontents
+\listoffigures
+\listoftables
+\lstlistoflistings
+
+\mainmatter
+%\input{chapters/kap 01 einleitung}
+%\input{chapters/kap 02 problem und aufgaben}
+%\input{chapters/kap 03 uebersicht}
+%\input{chapters/kap 04 historie}
+\input{chapters/kap 05 funktionsweise}
+%\input{chapters/kap 06 anwendungen}
+%\input{chapters/kap 07 auswahl}
+%\input{chapters/kap 08 praxisbeispiel}
+%\input{chapters/kap 09 ausblick}
+
+\backmatter
+\bibliography{literatur}
+\printindex
+
+\begin{appendix}
+	\include{chapters/Glossar}
+%	\include{chapters/Selbststaendigkeitserklaerung}
+\end{appendix}
+
+\end{document}

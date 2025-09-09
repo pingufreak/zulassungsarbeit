@@ -1,0 +1,173 @@
+\chapter{Einleitung}
+
+In den letzten Jahren haben Hash-Verfahren wesentlich an Bedeutung gewonnen (Quelle). Die Einsatzgebiete sind breit gefächert, sodass sie zum optimalen Speichern und Indizieren von Daten, zur Verkettung von Blöcken in Blockchains und zum sicheren Speichern von Passwörtern verwendet werden.\\
+\\
+Im Bereich Embedded Systems bieten Hash-Verfahren eine Möglichkeit zum Ressourcenarmen und sicheren Speichern von Daten. Dabei ist insbesondere der Speicherplatzbedarf und die Energieeffizienz relevant.\\
+\\
+In dieser Arbeit werden zunächst die wichtigsten Funktionsprinzipien und Anwendungsbereiche von Hash-Verfahren zusammengefasst. Im Kontext dazu wird auf aktuelle Literatur verwiesen.\\
+\\
+Im 
+
+und im IoT Bereich angewendet werden. Diese Arbeit konzentriert sich auf das allgemeine Funktionsprinzip und die Anwendungen von Hash-Verfahren. Dabei wird insbesondere die Anwendung im IoT-Bereich anhand von einem Praxisbeispiel erläutert. 
+
+Was ist zu lösen
+
+
+Begonnen werden soll mit einer Einleitung zum Thema, also Hintergrund und Ziel erläutert werden.
+
+Weiterhin wird das vorliegende Problem diskutiert: Was ist zu lösen, warum ist es wichtig, dass man dieses Problem löst und welche Lösungsansätze gibt es bereits. Der Bezug auf vorhandene oder eben bisher fehlende Lösungen begründet auch die Intention und Bedeutung dieser Arbeit. Dies können allgemeine Gesichtspunkte sein: Man liefert einen Beitrag für ein generelles Problem oder man hat eine spezielle Systemumgebung oder ein spezielles Produkt (z.B. in einem Unternehmen), woraus sich dieses noch zu lösende Problem ergibt.
+
+Im weiteren Verlauf wird die Problemstellung konkret dargestellt: Was ist spezifisch zu lösen? Welche Randbedingungen sind gegeben und was ist die Zielsetzung? Letztere soll das
+beschreiben, was man mit dieser Arbeit (mindestens) erreichen möchte.
+
+
+
+\input{chapters/Kurzfassung} 			% Kurzfassung Deutsch/English
+\tableofcontents 						% Inhaltsverzeichnis
+%--------------------------------------------------------------------------
+\mainmatter                        		% Hauptteil (ab hier arab. Seitenzahlen)
+%--------------------------------------------------------------------------
+% Die Kapitel werden in separaten .tex-Dateien abgelegt und hier eingebunden.
+\input{chapters/EinleitungProblemstellung}
+Warum sind Hash-Verfahren relevant? 
+Welche Probleme lösen Hash-Verfahren?
+Relevanz von Hashing-Verfahren 
+Nutzung für eingebettete Systeme
+Inhaltlicher Aufbau
+\input{chapters/Historie}
+Entstehung von Hash-Verfahren
+\input{chapters/Grundlagen}
+Funktionsprinzip
+ Eigenschaften und Funktionsweise
+ Angriffsvektoren und Lösungen
+Anwendungen
+ Anwendungsszenarien: kryptografisch vs. nicht-kryptografisch
+Auswahl
+ Auswahlverfahren (warum SHA-256, BLAKE3, MurmurHash etc.?)
+\input{chapters/Praxisbeispiel}
+Funktionsbeschreibung
+Anforderungen an das Hashverfahren im Spielkontext
+Sicherheit und Effizienz
+
+ch hatte die folgende idee: einen raspberry pico nehmen, damit mit einem webserver ein spiel bauen, welches hauptsächlich hash-verfahren verwendet. das spiel soll wie folgt funktionieren:
+- es gibt zwei spieler
+- spieler 1 gibt ein geheimwort ein im webinterface, welches spieler 2 erraten muss
+- das geheimwort wird als hash gespeichert, da der hash weniger daten benötigt als der vollständige string
+- spieler 1 gibt mehrere hinweise auf das geheimwort in form von weiteren wörtern
+- auch diese wörter werden als hash gespeichert
+- ist das geheimwort und die hinweise gespeichert, so kann der spieler 1 seine eingabe abschließen. 
+- nach abschluss erscheint im webinterface die eingabemaske für die hinweise und das geheimwort
+- der spieler 2 gibt die hinweise ein, der pico vergleicht die hashsummen
+- stimmt eine hashsumme überein, so wird auf dem webinterface angezeigt, dass das wort richtig war und spieler2 auf einem blatt papier aufschreiben soll
+- gibt der spieler 2 das richtige geheimwort ein, also stimmt der hash überein, wird angezeigt: das war richtig. dann die hashes wieder gelöscht und das webinterface zeigt wieder die eingabemaske für spieler 1 an.
+
+die idee von dem spiel soll folgendes zeigen:
+- die belegung einer fixen statt dynamischen datenstruktur (da hashes ja eine statische länge haben, das ist ein vorteil)
+- die auswahl eines angemessenen hashverfahren
+- es soll ausgewertet werden, ob das verfahren eins der sicherheitseigenschaften verwenden muss, oder ob explizit darauf verzeichtet weerden kann: preimage resistaent, second preimage resistant, collision resistance (es ist unwahrscheinlich, dass ein richtiges wort gleichzeitig auch eine kollosion erzeugt, daher ist die collision resistance vernachlässigbar)
+- es soll power profiling gemacht werden und verschiedene hashes im bezug auf den stromverbrauch verglichen werden
+\input{chapters/Hardware}
+Hardware: Raspberry Pi Pico
+\input{chapters/Software}
+Libraries mit Krypto-Funktionen
+
+Serial Console
+
+Hash-Verfahren: welche implementiert wurden und warum
+
+Datenstrukturen (fixe Länge etc.)
+\input{chapters/Evaluierung}
+Sicherheit: Welche Eigenschaften werden gebraucht / nicht gebraucht?
+
+Stromverbrauch: Vergleich verschiedener Hashes mit Power Profiling (Messmethode, Setup, Resultate)
+
+Praktikabilität: Reaktionszeit, RAM-Verbrauch, Fehlerfälle
+
+\input{chapters/Erkenntnisse}
+Welche Hashverfahren eignen sich für eingebettete Systeme?
+
+Welche Sicherheitsmerkmale sind wann sinnvoll?
+
+Relevanz der Ergebnisse für reale Anwendungen
+
+\input{chapters/ZusammenfassungAusblick}
+Zusammenfassung der Ergebnisse
+
+Was lässt sich übertragen?
+
+Weitere Ideen (z. B. Erweiterung auf mehrere Clients, Mobile-Version etc.)
+
+
+
+
+
+
+In den letzten Jahren ist der Klima-Wandel und deren Folgen immer mehr in den
+Vordergrund geraten. Dabei spielt nicht selten der stetig wachsende Energiebedarf
+der Gesellschaft eine wesentliche Rolle. Da Energie nicht unbegrenzt verf¨ugbar ist,
+macht sich der wachsende Bedarf auch in steigenden Kosten bemerkbar. Dementsprechend
+bieten viele Bereiche ein großes Potential, Energie und damit auch Kosten
+einzusparen. Es ist nicht immer offensichtlich, welche Bereiche optimiert werden
+k¨onnen. Insbesondere alte Geb¨aude und Wohnungen bieten ein erhebliches
+Einsparpotential. Oft werden diese jedoch abgerissen und neu gebaut. Dabei wird
+vergessen, dass durch die Sanierungen zus¨atzlich Ressourcen verbraucht werden.
+Im Wohnbereich hat sich bei Neubauten das Smart-Home etabliert, womit beispielsweise
+die Heizung, die Rolll¨aden und die Fenster gesteuert werden k¨onnen.
+Oft werden zus¨atzlich dazu Daten von Sensoren zur Temperatur und Luftfeuchtigkeit
+erfasst. Durch die Korrelation dieser Daten kann die Steuerung automatisiert
+erfolgen, sodass der Energiebedarf optimiert und die Kosten gesenkt werden
+k¨onnen. In alten Geb¨auden fehlen oft solche L¨osungen. Genau hier setzt diese
+Projektarbeit an und soll eine Basis f¨ur die ¨Uberwachung von Altbau-Wohnungen
+bieten.
+
+
+
+
+
+
+Im Rahmen dieser wissenschaftlichen Arbeit wurden Funktionsprinzipien und Anwendungen von Hashing-Verfahren behandelt. Das Ziel dieser Arbeit ist, einen kompakten Überblick über die wesentlichen Eigenschaften zu geben und diese mit einem Praxisbeispiel zu festigen. Für das Praxisbeispiel wird dabei ein Raspberry Pico verwendet, mit dem verschiedene Hash-Verfahren ausprobiert, die Energieeffizienz ausgewertet und ein praxisnahes Ratespiel auf Hash-Verfahren abgebildet wird. über die aktuellste Literatur zu geben und ist, eine Grundlage zum Sparen von Energie
+zu schaffen. Es werden Sensoren zur ¨Uberwachung von Temperatur, Luftfeuchtigkeit
+und Schließkontakten von Fenstern verwendet. Das Sensornetzwerk soll eine
+Grundlage zur ¨Uberwachung ge¨offneter Fenster und dem Verh¨altnis zwischen Temperatur
+und Luftfeuchtigkeit der Wohnung bieten. Die Daten sollen zur Optimierung
+der Heizkosten ¨uber einen l¨angeren Zeitraum außerhalb dieser Projektarbeit
+betrachtet werden.
+Die Software wurde so angepasst, dass wenig Energie verbraucht wird. Das Sensornetzwerk
+wurde mit f¨unf Raspberry Pico W als Sensorcontroller und einem
+Raspberry Pi 3b als Sensorgateway aufgebaut.
+Die Luftfeuchtigkeit und Temperatur werden mittels einem DHT22 direkt am
+Raspberry Pi erfasst. Dazu wurde ein Python-Programm implementiert.
+Zur ¨Ubertragung der Daten vom Sensorcontroller zum Sensorgateway wurde das
+Protokoll MQTT verwendet. Es wurde ein MQTT-Server f¨ur den Raspberry Pi 3b
+unter Linux und ein MQTT-Client f¨ur den Raspberry Pico W in C implementiert.
+Dazu wurde die MQTT-Spezifikation analysiert und f¨ur eine reduzierte Implementierung
+evaluiert.
+Die Daten werden ¨uber die Software Telegraf als MQTT-Subscriber an eine Influx-
+Datenbank weitergeleitet. Die Daten aus der Influx-Datenbank werden mit einem
+Grundriss-Diagramm der Wohnung in Grafana visualisiert.
+
+
+
+
+
+Die Einleitung erläutert die Relevanz und Anwendungsbereiche von Hash-Verfahren. Dazu wird anhand von Anwendungsbeispielen auf aktuelle Literatur verwiesen. Es wird die Problem
+
+Hintergrund und Ziel
+Problem diskutiert
+- Was, Warum, Welche Lösungsansätze gibt es bereits
+- Bezug auf vorhandene oder fehlende Lösungen begründet die Intention und Bedeutung dieser Arbeit.
+- Was ist zu lösen? Welche Randbedingungen sind gegeben und was ist die Zielsetzung?
+- Letzte soll beschreiben, was mit dieser Arbeit mindestens erreicht werden soll.
+
+
+
+einige Lödie Relevanz von Hash-Verfahren und auf aktuelle Literatur hingewiesen. Einleitung 
+wird auf die wesentliche Literatur hingewiesen und die Problemstellungen genannt, für die Hash-Verfahren eine Lösung sein können. Im Abschnitt Historie wird der Ursprung und die zeitlichen Verbesserungen wiedergegeben. Abschließend werden die aktuellsten Hash-Verfahren vorgestellt. Im Kapitel Grundlagen wird das Funktionsprinzip von Hash-Verfahren beschrieben. Es werden die wesentlichen Angriffs-Szenarien und Anpassungen vorgestellt. Das Kapitel Praxisbeispiel 
+
+auf Hash-Verfahren und der Ursprung von Hash-Verfahren auf die Entstehung von von Hash-Verfahren eingegangen und die 
+
+
+
+
+
+

@@ -1,0 +1,53 @@
+\babel@toc {ngerman}{}\relax 
+\babel@toc {ngerman}{}\relax 
+\contentsline {chapter}{\numberline {1}Einleitung}{1}{chapter.1}%
+\contentsline {chapter}{\numberline {2}Problem- und Aufgabenstellung}{3}{chapter.2}%
+\contentsline {chapter}{\numberline {3}Übersicht}{4}{chapter.3}%
+\contentsline {chapter}{\numberline {4}Historie}{5}{chapter.4}%
+\contentsline {section}{\numberline {4.1}NIST}{5}{section.4.1}%
+\contentsline {chapter}{\numberline {5}Funktionsweise}{6}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Grundlegende Eigenschaften}{6}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Sicherheitsanforderungen}{7}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Angriffsszenarien}{7}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Schubfachprinzip}{7}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Geburtstags Paradoxon}{8}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}MD5}{8}{section.5.4}%
+\contentsline {section}{\numberline {5.5}SHA1}{8}{section.5.5}%
+\contentsline {section}{\numberline {5.6}SHA-2}{9}{section.5.6}%
+\contentsline {section}{\numberline {5.7}SHA-3}{9}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Argon2}{9}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Blake2 mit Argon2}{9}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Tiger}{9}{section.5.10}%
+\contentsline {section}{\numberline {5.11}Deep Hashing}{10}{section.5.11}%
+\contentsline {section}{\numberline {5.12}Post-Quantum-Kryptografie}{10}{section.5.12}%
+\contentsline {section}{\numberline {5.13}Zukünftige Algorithmen}{13}{section.5.13}%
+\contentsline {section}{\numberline {5.14}Testen der Hashfunktion}{13}{section.5.14}%
+\contentsline {section}{\numberline {5.15}Unkeyed vs. Keyed Hashing}{14}{section.5.15}%
+\contentsline {chapter}{\numberline {6}Anwendungen}{15}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Integritätsprüfung}{15}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Digitale Signaturen}{16}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Virenscanner}{17}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Passwort Hashing}{17}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Übertragen von Hashes}{17}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Speichern von Hashes}{18}{subsection.6.4.2}%
+\contentsline {section}{\numberline {6.5}Blockchain}{18}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Eingebettete Systeme}{18}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Datenbanken}{19}{section.6.7}%
+\contentsline {section}{\numberline {6.8}HMAC}{19}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Schlüsselableitungsfunktionen}{20}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Digitale Signaturen}{21}{section.6.10}%
+\contentsline {section}{\numberline {6.11}Post Quantum Kryptografie}{22}{section.6.11}%
+\contentsline {section}{\numberline {6.12}Zusätzliche Anwendungen eventuell hinzufügen}{22}{section.6.12}%
+\contentsline {chapter}{\numberline {7}Auswahl}{23}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Passwort}{23}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Forward Secrecy}{23}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Optimale Auswahl}{23}{section.7.3}%
+\contentsline {chapter}{\numberline {8}Praxisbeispiel}{24}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Konzeption des Spiels}{24}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Hardware}{25}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Implementierung}{25}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Beispielhafter Spielablauf}{26}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Messung des Stromverbrauchs mittels Power-Profiling}{27}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Reflexion der Ergebnisse}{27}{section.8.6}%
+\contentsline {chapter}{\numberline {9}Zusammenfassung Ausblick}{28}{chapter.9}%
+\contentsline {chapter}{Literaturverzeichnis}{29}{chapter*.7}%
