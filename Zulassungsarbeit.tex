@@ -1,8 +1,7 @@
 %%%%%%%%%%%%%%%%%%% vorlage.tex %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %
 % LaTeX-Vorlage zur Erstellung von Projekt-Dokumentationen
-% im Fachbereich Informatik der Hochschule Trier
-%
+% im Fachbereich I 
 % Basis: Vorlage svmono des Springer Verlags
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -104,22 +103,21 @@
 
 \input{chapters/Kurzfassung}
 \tableofcontents
-\listoffigures
+%Nicht notwendig
+%\listoffigures
 \listoftables
 \lstlistoflistings
 
 \mainmatter
-%\input{chapters/kap 01 einleitung}
-%\input{chapters/kap 02 problem und aufgaben}
-%\input{chapters/kap 03 uebersicht}
-%\input{chapters/kap 04 historie}
-\input{chapters/kap 05 funktionsweise}
-%\input{chapters/kap 06 anwendungen}
-%\input{chapters/kap 07 auswahl}
-%\input{chapters/kap 08 praxisbeispiel}
-%\input{chapters/kap 09 ausblick}
+\input{chapters/kap 01 einleitung}
+\input{chapters/kap 02 funktionsweise}
+\input{chapters/kap 03 anwendungen}
+\input{chapters/kap 04 auswahl}
+\input{chapters/kap 05 praxisbeispiel}
+\input{chapters/kap 06 ausblick}
 
 \backmatter
+\bibliographystyle{plain}
 \bibliography{literatur}
 \printindex
 

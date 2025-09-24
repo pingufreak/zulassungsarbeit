@@ -1,3 +1,42 @@
-\begin{thebibliography}{}
+\begin{thebibliography}{1}
+
+\bibitem{7}
+Shu-jen Chang, Ray Perlner, William~E. Burr, Meltem Sonmez~Turan, John~M.
+  Kelsey, Souradyuti Paul, and Lawrence~E. Bassham.
+\newblock Third-{{Round Report}} of the {{SHA-3 Cryptographic Hash Algorithm
+  Competition}}.
+\newblock Technical Report NIST IR 7896, {National Institute of Standards and
+  Technology}, Gaithersburg, MD, November 2012.
+
+\bibitem{5}
+{M-J. Saarinen} and {J-P. Aumasson}.
+\newblock The {{BLAKE2 Cryptographic Hash}} and {{Message Authentication Code}}
+  ({{MAC}}).
+\newblock Technical Report RFC7693, RFC Editor, November 2015.
+
+\bibitem{3}
+David MacKenzie and Dirk Eddelbuettel.
+\newblock Linux {{Manpage}} time, 2025.
+
+\bibitem{4}
+{National Institute of Standards and Technology (US)}.
+\newblock Secure hash standard.
+\newblock Technical Report NIST FIPS 180-4, {National Institute of Standards
+  and Technology (U.S.)}, Washington, D.C., 2015.
+
+\bibitem{6}
+{National Institute of Standards and Technology (US)}.
+\newblock {{SHA-3}} standard : Permutation-based hash and extendable-output
+  functions.
+\newblock Technical Report error: 202, {National Institute of Standards and
+  Technology (U.S.)}, Washington, D.C., 2015.
+
+\bibitem{1}
+Paul Rubin, David MacKenzie, and Stuart Kemp.
+\newblock Linux {{Manpage}} dd, 2025.
+
+\bibitem{2}
+{The OpenSSL Project Authors}.
+\newblock Linux {{Manpage}} openssl, 2025.
 
 \end{thebibliography}
