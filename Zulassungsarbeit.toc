@@ -9,40 +9,40 @@
 \contentsline {subsection}{\numberline {2.3.2}Geburtstags Paradoxon}{5}{subsection.2.3.2}%
 \contentsline {section}{\numberline {2.4}SHA-1}{6}{section.2.4}%
 \contentsline {section}{\numberline {2.5}SHA-2}{6}{section.2.5}%
-\contentsline {section}{\numberline {2.6}SHA-3}{6}{section.2.6}%
+\contentsline {section}{\numberline {2.6}SHA-3}{7}{section.2.6}%
 \contentsline {section}{\numberline {2.7}Blake2}{7}{section.2.7}%
 \contentsline {section}{\numberline {2.8}Tiger}{7}{section.2.8}%
 \contentsline {section}{\numberline {2.9}Deep Hashing}{7}{section.2.9}%
-\contentsline {section}{\numberline {2.10}Post-Quantum-Kryptografie}{7}{section.2.10}%
+\contentsline {section}{\numberline {2.10}Post-Quantum-Kryptografie}{8}{section.2.10}%
 \contentsline {section}{\numberline {2.11}Zukünftige Algorithmen}{11}{section.2.11}%
 \contentsline {section}{\numberline {2.12}Testen der Hashfunktion}{11}{section.2.12}%
 \contentsline {section}{\numberline {2.13}Unkeyed vs. Keyed Hashing}{11}{section.2.13}%
-\contentsline {chapter}{\numberline {3}Anwendungen}{12}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Integritätsprüfung}{12}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Digitale Signaturen}{13}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Virenscanner}{14}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Passwort Hashing}{14}{section.3.4}%
-\contentsline {subsection}{\numberline {3.4.1}Übertragen von Hashes}{14}{subsection.3.4.1}%
-\contentsline {subsection}{\numberline {3.4.2}Speichern von Hashes}{15}{subsection.3.4.2}%
-\contentsline {subsection}{\numberline {3.4.3}Einsatz Moderner Hashverfahren}{15}{subsection.3.4.3}%
-\contentsline {section}{\numberline {3.5}Blockchain}{15}{section.3.5}%
-\contentsline {section}{\numberline {3.6}Eingebettete Systeme}{16}{section.3.6}%
-\contentsline {section}{\numberline {3.7}Datenbanken}{16}{section.3.7}%
-\contentsline {section}{\numberline {3.8}HMAC}{16}{section.3.8}%
-\contentsline {section}{\numberline {3.9}Schlüsselableitungsfunktionen}{17}{section.3.9}%
-\contentsline {section}{\numberline {3.10}Digitale Signaturen}{18}{section.3.10}%
-\contentsline {section}{\numberline {3.11}Post Quantum Kryptografie}{19}{section.3.11}%
-\contentsline {section}{\numberline {3.12}Zusätzliche Anwendungen eventuell hinzufügen}{19}{section.3.12}%
-\contentsline {chapter}{\numberline {4}Auswahl und Kombination}{20}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Anwendungsfall}{20}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Eigenschaften der Hashverfahren}{20}{section.4.2}%
-\contentsline {chapter}{\numberline {5}Praxisbeispiel}{22}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Konzeption des Spiels}{22}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Hardware}{23}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Implementierung}{23}{section.5.3}%
-\contentsline {section}{\numberline {5.4}Beispielhafter Spielablauf}{24}{section.5.4}%
-\contentsline {section}{\numberline {5.5}Messung des Stromverbrauchs mittels Power-Profiling}{25}{section.5.5}%
-\contentsline {section}{\numberline {5.6}Reflexion der Ergebnisse}{25}{section.5.6}%
-\contentsline {chapter}{\numberline {6}Zusammenfassung Ausblick}{26}{chapter.6}%
-\contentsline {chapter}{Literaturverzeichnis}{27}{chapter*.6}%
-\contentsline {chapter}{Glossar}{28}{appendix.A}%
+\contentsline {chapter}{\numberline {3}Anwendungen}{13}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Integritätsprüfung}{13}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Digitale Signaturen}{14}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Virenscanner}{15}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Passwort Hashing}{15}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Übertragen von Hashes}{15}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Speichern von Hashes}{16}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Einsatz Moderner Hashverfahren}{16}{subsection.3.4.3}%
+\contentsline {section}{\numberline {3.5}Blockchain}{16}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Eingebettete Systeme}{17}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Datenbanken}{17}{section.3.7}%
+\contentsline {section}{\numberline {3.8}HMAC}{17}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Schlüsselableitungsfunktionen}{18}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Digitale Signaturen}{19}{section.3.10}%
+\contentsline {section}{\numberline {3.11}Post Quantum Kryptografie}{20}{section.3.11}%
+\contentsline {section}{\numberline {3.12}Zusätzliche Anwendungen eventuell hinzufügen}{20}{section.3.12}%
+\contentsline {chapter}{\numberline {4}Auswahl und Kombination}{21}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Anwendungsfall}{21}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Eigenschaften der Hashverfahren}{21}{section.4.2}%
+\contentsline {chapter}{\numberline {5}Praxisbeispiel}{23}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Konzeption des Spiels}{23}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Hardware}{24}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Implementierung}{24}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Beispielhafter Spielablauf}{25}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Messung des Stromverbrauchs mittels Power-Profiling}{26}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Reflexion der Ergebnisse}{26}{section.5.6}%
+\contentsline {chapter}{\numberline {6}Zusammenfassung Ausblick}{27}{chapter.6}%
+\contentsline {chapter}{Literaturverzeichnis}{28}{chapter*.6}%
+\contentsline {chapter}{Glossar}{29}{appendix.A}%

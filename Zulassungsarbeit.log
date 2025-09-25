@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.6.22)  24 SEP 2025 21:04
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.6.22)  25 SEP 2025 05:09
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -911,33 +911,33 @@ LaTeX Warning: Citation `12 S. 349-367' on page 3 undefined on input line 17.
 LaTeX Warning: Citation `12 S. 347-349' on page 3 undefined on input line 19.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10--22
+Underfull \hbox (badness 10000) in paragraph at lines 10--20
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10--22
+Underfull \hbox (badness 10000) in paragraph at lines 10--20
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10--22
+Underfull \hbox (badness 10000) in paragraph at lines 10--20
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10--22
+Underfull \hbox (badness 10000) in paragraph at lines 10--20
 
  []
 
 
-Overfull \hbox (7.76146pt too wide) in paragraph at lines 10--22
+Overfull \hbox (7.76146pt too wide) in paragraph at lines 10--20
 \OT1/cmr/m/n/12 Blockchiffren wie AES k[]onnen auch als Has-h-funk-ti-on zweck-
 ent-frem-det. Der Schl[]ussel
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 10--22
+Underfull \hbox (badness 10000) in paragraph at lines 10--20
 
  []
 
@@ -947,44 +947,65 @@ Underfull \hbox (badness 10000) in paragraph at lines 10--22
 
 
 ]
+Underfull \hbox (badness 10000) in paragraph at lines 21--25
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 25--27
+
+ []
+
+
 
 [4]
+Underfull \hbox (badness 10000) in paragraph at lines 27--30
+
+ []
+
+
 
 [5]
-Overfull \hbox (7.59749pt too wide) in paragraph at lines 66--67
+
+[6]
+Overfull \hbox (6.93224pt too wide) in paragraph at lines 67--68
+\OT1/cmr/m/n/12 ve-ri-fi-ziert wer-den. htt-ps://github.com/BLAKE2/BLAKE2/tree/
+master/testvectors 
+ []
+
+
+Overfull \hbox (7.59749pt too wide) in paragraph at lines 69--70
 \OT1/cmr/m/n/12 Die Has-h-funk-ti-on Ti-ger wur-de 1995 von Ross An-der-son und
  Eli Biham ver[]offentlicht.
  []
 
 
 
-[6]
-
 [7]
 
 [8]
-Overfull \hbox (63.32838pt too wide) in paragraph at lines 101--111
+Overfull \hbox (63.32838pt too wide) in paragraph at lines 104--114
  [] 
  []
 
 
-Overfull \hbox (17.64653pt too wide) in paragraph at lines 152--154
+
+[9]
+Overfull \hbox (17.64653pt too wide) in paragraph at lines 155--157
 []$\OT1/cmtt/m/n/12 https : / / www . microsoft . com / en-[]us / research / wp
 -[]content / uploads / 2016 / 12 /
  []
 
 
 
-[9]
-
 [10]
-Overfull \hbox (55.19655pt too wide) in paragraph at lines 216--217
+Overfull \hbox (55.19655pt too wide) in paragraph at lines 217--218
 [][]$\OT1/cmtt/m/n/12 https : / / csrc . nist . gov / projects / cryptographic-
 []algorithm-[]validation-[]program /
  []
 
 
-Overfull \hbox (17.14653pt too wide) in paragraph at lines 217--218
+Overfull \hbox (17.14653pt too wide) in paragraph at lines 218--219
 [][]$\OT1/cmtt/m/n/12 https : / / github . com / raspberrypi / pico-[]examples 
 / blob / master / sha / sha256 /
  []
@@ -992,6 +1013,8 @@ Overfull \hbox (17.14653pt too wide) in paragraph at lines 217--218
 ) (chapters/kap 03 anwendungen.tex
 
 [11]
+
+[12]
 Kapitel 3.
 
 Overfull \hbox (65.48167pt too wide) in paragraph at lines 16--26
@@ -1000,7 +1023,7 @@ Overfull \hbox (65.48167pt too wide) in paragraph at lines 16--26
 
 
 
-[12
+[13
 
 
 ]
@@ -1011,8 +1034,6 @@ lt, dass ei-ne R[]uckberechnung
 
 
 
-[13]
-
 [14]
 
 [15]
@@ -1021,7 +1042,9 @@ lt, dass ei-ne R[]uckberechnung
 
 [17]
 
-[18]) (chapters/kap 04 auswahl.tex
+[18]
+
+[19]) (chapters/kap 04 auswahl.tex
 Overfull \hbox (14.05861pt too wide) in paragraph at lines 140--1
 \OT1/cmr/m/n/12 Digitale Si-gna-tu-ren Mes-sa-ge Au-then-ti-ca-ti-on Co-des PQC
  al-go-rithm Kryp-tow[]ahrungen
@@ -1029,7 +1052,7 @@ Overfull \hbox (14.05861pt too wide) in paragraph at lines 140--1
 
 
 
-[19]
+[20]
 Kapitel 4.
 (C:\Users\marti\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2024/09/23 1.10c listings language file
@@ -1038,7 +1061,7 @@ File: lstlang1.sty 2024/09/23 1.10c listings language file
 File: lstlang1.sty 2024/09/23 1.10c listings language file
 )
 
-[20
+[21
 
 
 ]
@@ -1075,31 +1098,31 @@ sha3 / sha-[]3bittestvectors . zip$[]\OT1/cmr/m/n/9 ,
 
 ) (chapters/kap 05 praxisbeispiel.tex
 
-[21]
+[22]
 Kapitel 5.
 
 
-[22
+[23
 
 
 ]
 
-[23]
+[24]
 
-[24]) (chapters/kap 06 ausblick.tex
+[25]) (chapters/kap 06 ausblick.tex
 
-[25]
+[26]
 Kapitel 6.
 )
 
-[26
+[27
 
 
 ] (Zulassungsarbeit.bbl)
 No file Zulassungsarbeit.ind.
 
 
-[27
+[28
 
 
 
@@ -1114,7 +1137,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 3--12
 
 )
 
-[28
+[29
 
 
 
@@ -1127,13 +1150,16 @@ L3 programming layer <2025-05-26>
 
 LaTeX Warning: There were undefined references.
 
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
 Package rerunfilecheck Info: File `Zulassungsarbeit.out' has not changed.
 (rerunfilecheck)             Checksum: C920A026F203416459215840D949EC05;6852.
  ) 
 Here is how much of TeX's memory you used:
- 15738 strings out of 468225
- 247576 string characters out of 5432973
- 885483 words of memory out of 5000000
+ 15739 strings out of 468225
+ 247583 string characters out of 5432973
+ 885482 words of memory out of 5000000
  43874 multiletter control sequences out of 15000+600000
  637012 words of font info for 79 fonts, out of 8000000 for 9000
  1146 hyphenation exceptions out of 8191
@@ -1158,9 +1184,9 @@ onts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/marti/AppData/Local/Programs
 /MiKTeX/fonts/type1/public/amsfonts/cm/cmtt12.pfb><C:/Users/marti/AppData/Local
 /Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt8.pfb><C:/Users/marti/AppDa
 ta/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt9.pfb>
-Output written on Zulassungsarbeit.pdf (34 pages, 371619 bytes).
+Output written on Zulassungsarbeit.pdf (35 pages, 373362 bytes).
 PDF statistics:
- 590 PDF objects out of 1000 (max. 8388607)
- 112 named destinations out of 1000 (max. 500000)
+ 594 PDF objects out of 1000 (max. 8388607)
+ 113 named destinations out of 1000 (max. 500000)
  374 words of extra memory for PDF output out of 10000 (max. 10000000)
 
