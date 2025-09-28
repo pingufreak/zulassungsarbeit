@@ -1,17 +1,33 @@
 This is BibTeX, Version 0.99d
 Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: Zulassungsarbeit.aux
-Reallocating 'name_of_file' (item size: 1) to 6 items.
-The style file: plain.bst
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: plainurl.bst
 Reallocating 'name_of_file' (item size: 1) to 10 items.
 Reallocating 'name_of_file' (item size: 1) to 21 items.
 A level-1 auxiliary file: chapters/Glossar.aux
+Reallocating 'glb_str_end' (item size: 4) to 20 items.
+Reallocating 'glb_str_ptr' (item size: 4) to 20 items.
+Reallocating 'global_strs' (item size: 1) to 4000000 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
 Database file #1: literatur.bib
-Warning--I didn't find a database entry for "25"
-Warning--I didn't find a database entry for "23"
-Warning--I didn't find a database entry for "24"
+Warning--entry type for "24" isn't style-file defined
+--line 199 of file literatur.bib
+Warning--entry type for "4" isn't style-file defined
+--line 248 of file literatur.bib
+Warning--entry type for "5" isn't style-file defined
+--line 264 of file literatur.bib
+Warning--entry type for "6" isn't style-file defined
+--line 279 of file literatur.bib
+Warning--entry type for "7" isn't style-file defined
+--line 296 of file literatur.bib
 Warning--to sort, need author or key in 10
 Warning--to sort, need author or key in 18
+Warning--to sort, need author or key in 25
+Warning--empty author in 25
+Warning--empty journal in 25
+Warning--empty year in 25
 Warning--empty author in 10
 Warning--empty journal in 10
 Warning--empty year in 10
@@ -20,47 +36,58 @@ Warning--empty journal in 18
 Warning--empty year in 18
 Warning--empty journal in 15
 Warning--empty year in 15
+Warning--empty journal in 9
+Warning--empty year in 9
+Warning--empty year in 21
+Warning--empty year in 14
+Warning--empty year in 17
+Warning--empty year in 12
+Warning--empty year in 22
+Warning--empty year in 23
+Warning--empty year in 13
 Warning--empty journal in 20
 Warning--empty year in 20
-You've used 21 entries,
-            2118 wiz_defined-function locations,
-            599 strings with 7612 characters,
-and the built_in function-call counts, 6524 in all, are:
-= -- 585
-> -- 373
-< -- 10
-+ -- 143
-- -- 120
-* -- 447
-:= -- 1107
-add.period$ -- 56
-call.type$ -- 21
-change.case$ -- 102
+Warning--empty year in 8
+Warning--empty year in 16
+You've used 24 entries,
+            2943 wiz_defined-function locations,
+            749 strings with 9027 characters,
+and the built_in function-call counts, 9731 in all, are:
+= -- 947
+> -- 349
+< -- 6
++ -- 128
+- -- 102
+* -- 512
+:= -- 1316
+add.period$ -- 77
+call.type$ -- 24
+change.case$ -- 116
 chr.to.int$ -- 0
-cite$ -- 33
-duplicate$ -- 256
-empty$ -- 493
-format.name$ -- 120
-if$ -- 1357
+cite$ -- 51
+duplicate$ -- 297
+empty$ -- 975
+format.name$ -- 102
+if$ -- 2561
 int.to.chr$ -- 0
-int.to.str$ -- 21
-missing$ -- 18
-newline$ -- 98
-num.names$ -- 42
-pop$ -- 154
+int.to.str$ -- 24
+missing$ -- 21
+newline$ -- 125
+num.names$ -- 46
+pop$ -- 342
 preamble$ -- 1
-purify$ -- 85
+purify$ -- 97
 quote$ -- 0
-skip$ -- 186
+skip$ -- 692
 stack$ -- 0
-substring$ -- 254
-swap$ -- 55
-text.length$ -- 10
+substring$ -- 289
+swap$ -- 77
+text.length$ -- 26
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 74
-warning$ -- 12
-while$ -- 54
-width$ -- 23
-write$ -- 214
-(There were 15 warnings)
+type$ -- 84
+warning$ -- 27
+while$ -- 58
+width$ -- 26
+write$ -- 233
+(There were 32 warnings)

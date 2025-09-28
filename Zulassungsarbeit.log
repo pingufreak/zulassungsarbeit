@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.6.22)  28 SEP 2025 16:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.6.22)  28 SEP 2025 21:30
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -813,9 +813,9 @@ Underfull \hbox (badness 10000) in paragraph at lines 2--1
  []
 
 
-Overfull \hbox (7.43219pt too wide) in paragraph at lines 2--1
-\OT1/cmr/m/n/12 ten-ban-ken, HMAC, Schl[]usselableitungsfunktionen und Post-Qua
-ntum-Kryptografie.
+Overfull \hbox (121.8588pt too wide) in paragraph at lines 2--1
+\OT1/cmr/m/n/12 Passwort-Hashing, Block-chain, ein-ge-bet-te-te Sys-te-me, Da-t
+en-ban-ken, HMAC, Schl[]usselableitungsfunktionen
  []
 
 
@@ -944,10 +944,6 @@ Kapitel 3.
 [10]
 
 [11]
-
-LaTeX Warning: Citation `25' on page 12 undefined on input line 51.
-
-
 Underfull \hbox (badness 10000) in paragraph at lines 43--53
 
  []
@@ -980,14 +976,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 43--53
 
 
 [12]
-
-LaTeX Warning: Citation `23' on page 13 undefined on input line 69.
-
-
-LaTeX Warning: Citation `24' on page 13 undefined on input line 71.
-
-
-Overfull \hbox (28.63344pt too wide) in paragraph at lines 69--103
+Overfull \hbox (34.00832pt too wide) in paragraph at lines 69--103
 \OT1/cmr/m/n/12 Bei-spiel aus dem Buch Un-der-stan-ding Cryp-to-gra-phy [[]]. D
 ie Schl[]usselableitungsfunktion
  []
@@ -1195,8 +1184,18 @@ No file Zulassungsarbeit.ind.
 [25]
 \openout2 = `chapters/Glossar.aux'.
 
- (chapters/Glossar.tex)
-Underfull \hbox (badness 10000) in paragraph at lines 3--125
+ (chapters/Glossar.tex
+Underfull \hbox (badness 2799) in paragraph at lines 2--2
+[]|\OT1/cmr/m/n/12 Advanced En-cryp-ti-on Stan-dard, sym-me-tri-sches Ver-
+ []
+
+
+Underfull \hbox (badness 7451) in paragraph at lines 24--24
+[]|\OT1/cmr/m/n/12 Second-Preimage Re-si-
+ []
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 2--125
 
  []
 
@@ -1206,23 +1205,21 @@ Underfull \hbox (badness 10000) in paragraph at lines 3--125
 
 
 
-] (Zulassungsarbeit.aux (chapters/Glossar.aux))
+]
+
+[27] (Zulassungsarbeit.aux (chapters/Glossar.aux))
  ***********
 LaTeX2e <2025-06-01>
 L3 programming layer <2025-05-26>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
 Package rerunfilecheck Info: File `Zulassungsarbeit.out' has not changed.
 (rerunfilecheck)             Checksum: C8893C23BA3E371A16D86E0A6B7557F8;5955.
  ) 
 Here is how much of TeX's memory you used:
- 15760 strings out of 468225
- 247582 string characters out of 5432973
- 885263 words of memory out of 5000000
- 43890 multiletter control sequences out of 15000+600000
+ 15767 strings out of 468225
+ 247622 string characters out of 5432973
+ 885305 words of memory out of 5000000
+ 43893 multiletter control sequences out of 15000+600000
  637012 words of font info for 79 fonts, out of 8000000 for 9000
  1146 hyphenation exceptions out of 8191
  63i,12n,67p,1991b,1256s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1246,9 +1243,9 @@ onts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/marti/AppData/Local/Programs
 /MiKTeX/fonts/type1/public/amsfonts/cm/cmtt12.pfb><C:/Users/marti/AppData/Local
 /Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt8.pfb><C:/Users/marti/AppDa
 ta/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt9.pfb>
-Output written on Zulassungsarbeit.pdf (31 pages, 366529 bytes).
+Output written on Zulassungsarbeit.pdf (32 pages, 377279 bytes).
 PDF statistics:
- 604 PDF objects out of 1000 (max. 8388607)
- 121 named destinations out of 1000 (max. 500000)
+ 645 PDF objects out of 1000 (max. 8388607)
+ 125 named destinations out of 1000 (max. 500000)
  326 words of extra memory for PDF output out of 10000 (max. 10000000)
 
