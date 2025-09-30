@@ -54,6 +54,12 @@ Matthew Fritter, Nadir Ould-Khessal, Scott Fazackerley, and Ramon Lawrence.
   {{Computer Engineering}} ({{CCECE}})}, pages 1--5. IEEE.
 \newblock URL: \url{https://ieeexplore.ieee.org/document/8447870/}.
 
+\bibitem{37}
+Chris Gilbert and Mercy~Abiola Gilbert.
+\newblock Exploring {{Secure Hashing Algorithms}} for {{Data Integrity
+  Verification}}.
+\newblock 7(11).
+
 \bibitem{9}
 {Haifaa Ahmed Hasan}, {Hassan F. Al-Layla}, and {Farah N. Ibraheem}.
 \newblock A {{Review}} of {{Hash Function Types}} and their {{Applications}}.
@@ -114,13 +120,19 @@ David MacKenzie and Dirk Eddelbuettel.
 \newblock \href {https://doi.org/10.6028/NIST.FIPS.202}
   {\path{doi:10.6028/NIST.FIPS.202}}.
 
-\bibitem{29}
+\bibitem{35}
 Philippe Oechslin.
 \newblock Making a {{Faster Cryptanalytic Time-Memory Trade-Off}}.
 \newblock In Dan Boneh, editor, {\em Advances in {{Cryptology}} - {{CRYPTO}}
   2003}, volume 2729, pages 617--630. Springer Berlin Heidelberg.
-\newblock \href {https://doi.org/10.1007/978-3-540-45146-4_36}
+\newblock URL: \url{http://doi.org/10.1007/978-3-540-45146-4_36}, \href
+  {https://doi.org/10.1007/978-3-540-45146-4_36}
   {\path{doi:10.1007/978-3-540-45146-4_36}}.
+
+\bibitem{36}
+Jack O’Connor, Jean-Philippe Aumasson, Samuel Neves, and Zooko
+  Wilcox-O’Hearn.
+\newblock One function, fast everywhere.
 
 \bibitem{12}
 Christof Paar and Jan Pelzl.
