@@ -12,6 +12,22 @@ Migration zu post-quanten-kryptografie - handlungsempfehlungen des bsi.
   {{Applications Using Approved Hash Algorithms}}.
 \newblock URL: \url{https://doi.org/10.6028/NIST.SP.800-107r1}.
 
+\bibitem{33}
+Ibrahim Alkhwaja, Mohammed Albugami, Ali Alkhwaja, Mohammed Alghamdi, Hussam
+  Abahussain, Faisal Alfawaz, Abdullah Almurayh, and Nasro Min-Allah.
+\newblock Password {{Cracking}} with {{Brute Force Algorithm}} and {{Dictionary
+  Attack Using Parallel Programming}}.
+\newblock 13(10):5979.
+\newblock URL: \url{https://www.mdpi.com/2076-3417/13/10/5979}, \href
+  {https://doi.org/10.3390/app13105979} {\path{doi:10.3390/app13105979}}.
+
+\bibitem{28}
+Albrecht Beutelspacher and Marc-Alexander Zschiegner.
+\newblock {\em Das Schubfachprinzip}, pages 1--9.
+\newblock Vieweg+Teubner Verlag.
+\newblock \href {https://doi.org/10.1007/978-3-322-94297-5_1}
+  {\path{doi:10.1007/978-3-322-94297-5_1}}.
+
 \bibitem{15}
 Alex Biryukov, Daniel Dinu, and Dmitry Khovratovich.
 \newblock Argon2: The memory-hard function for password hashing and other
@@ -25,6 +41,18 @@ Shu-jen Chang, Ray Perlner, William~E. Burr, Meltem Sonmez~Turan, John~M.
   Competition}}.
 \newblock \href {https://doi.org/10.6028/NIST.IR.7896}
   {\path{doi:10.6028/NIST.IR.7896}}.
+
+\bibitem{31}
+given-i={{Pers}} family=DlACONlS, given=Persl and Frederick Mosteller.
+\newblock Methods for {{Studying Coincidences}}.
+
+\bibitem{30}
+Matthew Fritter, Nadir Ould-Khessal, Scott Fazackerley, and Ramon Lawrence.
+\newblock Experimental {{Evaluation}} of {{Hash Function Performance}} on
+  {{Embedded Devices}}.
+\newblock In {\em 2018 {{IEEE Canadian Conference}} on {{Electrical}} \&
+  {{Computer Engineering}} ({{CCECE}})}, pages 1--5. IEEE.
+\newblock URL: \url{https://ieeexplore.ieee.org/document/8447870/}.
 
 \bibitem{9}
 {Haifaa Ahmed Hasan}, {Hassan F. Al-Layla}, and {Farah N. Ibraheem}.
@@ -85,6 +113,14 @@ David MacKenzie and Dirk Eddelbuettel.
   functions.
 \newblock \href {https://doi.org/10.6028/NIST.FIPS.202}
   {\path{doi:10.6028/NIST.FIPS.202}}.
+
+\bibitem{29}
+Philippe Oechslin.
+\newblock Making a {{Faster Cryptanalytic Time-Memory Trade-Off}}.
+\newblock In Dan Boneh, editor, {\em Advances in {{Cryptology}} - {{CRYPTO}}
+  2003}, volume 2729, pages 617--630. Springer Berlin Heidelberg.
+\newblock \href {https://doi.org/10.1007/978-3-540-45146-4_36}
+  {\path{doi:10.1007/978-3-540-45146-4_36}}.
 
 \bibitem{12}
 Christof Paar and Jan Pelzl.
@@ -149,5 +185,14 @@ Xiaoyun Wang, Yiqun~Lisa Yin, and Hongbo Yu.
   {{CRYPTO}} 2005}, volume 3621, pages 17--36. Springer Berlin Heidelberg.
 \newblock URL: \url{https://doi.org/10.1007/11535218}, \href
   {https://doi.org/10.1007/11535218_2} {\path{doi:10.1007/11535218_2}}.
+
+\bibitem{27}
+A.~F. Webster and S.~E. Tavares.
+\newblock On the {{Design}} of {{S-Boxes}}.
+\newblock In Hugh~C. Williams, editor, {\em Advances in {{Cryptology}} —
+  {{CRYPTO}} ’85 {{Proceedings}}}, volume 218, pages 523--534. Springer
+  Berlin Heidelberg.
+\newblock \href {https://doi.org/10.1007/3-540-39799-X_41}
+  {\path{doi:10.1007/3-540-39799-X_41}}.
 
 \end{thebibliography}
