@@ -13,11 +13,11 @@
 \contentsline {section}{\numberline {2.5}SHA-3}{7}{section.2.5}%
 \contentsline {section}{\numberline {2.6}Blake}{7}{section.2.6}%
 \contentsline {section}{\numberline {2.7}Deep Hashing}{7}{section.2.7}%
-\contentsline {section}{\numberline {2.8}Testen der Hashfunktion}{8}{section.2.8}%
-\contentsline {section}{\numberline {2.9}Unkeyed vs. Keyed Hashing}{8}{section.2.9}%
+\contentsline {section}{\numberline {2.8}Testen von Hashverfahren}{8}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Schlüsselbasiertes Hashen}{8}{section.2.9}%
 \contentsline {chapter}{\numberline {3}Anwendungen}{9}{chapter.3}%
 \contentsline {section}{\numberline {3.1}Integritätsprüfung}{9}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Passwort Hashing}{10}{section.3.2}%
+\contentsline {section}{\numberline {3.2}Passwort-Hashing}{10}{section.3.2}%
 \contentsline {subsection}{\numberline {3.2.1}Übertragen von Hashes}{10}{subsection.3.2.1}%
 \contentsline {subsection}{\numberline {3.2.2}Speichern von Hashes}{10}{subsection.3.2.2}%
 \contentsline {section}{\numberline {3.3}Blockchain}{11}{section.3.3}%
