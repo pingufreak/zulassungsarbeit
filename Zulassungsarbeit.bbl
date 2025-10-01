@@ -6,11 +6,19 @@
 
 \bibitem{10}
 Migration zu post-quanten-kryptografie - handlungsempfehlungen des bsi.
+\newblock URL:
+  \url{https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Krypto/Post-Quanten-Kryptografie.pdf?__blob=publicationFile&v=1,
+  abgerufen am 30.09.2025}.
 
 \bibitem{18}
 {{NIST Special Publication}} 800-107 {{Revision}} 1, {{Recommendation}} for
   {{Applications Using Approved Hash Algorithms}}.
 \newblock URL: \url{https://doi.org/10.6028/NIST.SP.800-107r1}.
+
+\bibitem{44}
+Raspberry {{Pi Pico-series C}}/{{C}}++ {{SDK}}: {{Libraries}} and tools for
+  {{C}}/{{C}}++ development on {{Raspberry Pi}} microcontrollers.
+  hardware\_sha256.
 
 \bibitem{33}
 Ibrahim Alkhwaja, Mohammed Albugami, Ali Alkhwaja, Mohammed Alghamdi, Hussam
@@ -18,8 +26,14 @@ Ibrahim Alkhwaja, Mohammed Albugami, Ali Alkhwaja, Mohammed Alghamdi, Hussam
 \newblock Password {{Cracking}} with {{Brute Force Algorithm}} and {{Dictionary
   Attack Using Parallel Programming}}.
 \newblock 13(10):5979.
-\newblock URL: \url{https://www.mdpi.com/2076-3417/13/10/5979}, \href
-  {https://doi.org/10.3390/app13105979} {\path{doi:10.3390/app13105979}}.
+\newblock \href {https://doi.org/10.3390/app13105979}
+  {\path{doi:10.3390/app13105979}}.
+
+\bibitem{39}
+Adam Back.
+\newblock Hashcash - {{A Denial}} of {{Service Counter-Measure}}.
+\newblock URL: \url{http://www.hashcash.org/papers/hashcash.pdf, abgerufen am
+  30.09.2025}.
 
 \bibitem{28}
 Albrecht Beutelspacher and Marc-Alexander Zschiegner.
@@ -42,9 +56,16 @@ Shu-jen Chang, Ray Perlner, William~E. Burr, Meltem Sonmez~Turan, John~M.
 \newblock \href {https://doi.org/10.6028/NIST.IR.7896}
   {\path{doi:10.6028/NIST.IR.7896}}.
 
+\bibitem{43}
+Lianhua Chi and Xingquan Zhu.
+\newblock Hashing {{Techniques}}: {{A Survey}} and {{Taxonomy}}.
+\newblock 50(1):1--36.
+\newblock \href {https://doi.org/10.1145/3047307} {\path{doi:10.1145/3047307}}.
+
 \bibitem{31}
 given-i={{Pers}} family=DlACONlS, given=Persl and Frederick Mosteller.
 \newblock Methods for {{Studying Coincidences}}.
+\newblock URL: \url{https://doi.org/10.1007/978-0-387-44956-2_39}.
 
 \bibitem{30}
 Matthew Fritter, Nadir Ould-Khessal, Scott Fazackerley, and Ramon Lawrence.
@@ -52,13 +73,14 @@ Matthew Fritter, Nadir Ould-Khessal, Scott Fazackerley, and Ramon Lawrence.
   {{Embedded Devices}}.
 \newblock In {\em 2018 {{IEEE Canadian Conference}} on {{Electrical}} \&
   {{Computer Engineering}} ({{CCECE}})}, pages 1--5. IEEE.
-\newblock URL: \url{https://ieeexplore.ieee.org/document/8447870/}.
+\newblock URL: \url{https://doi.org/10.1109/CCECE.2018.8447870}.
 
 \bibitem{37}
 Chris Gilbert and Mercy~Abiola Gilbert.
 \newblock Exploring {{Secure Hashing Algorithms}} for {{Data Integrity
   Verification}}.
 \newblock 7(11).
+\newblock URL: \url{https://doi.org/10.2139/ssrn.5251606}.
 
 \bibitem{9}
 {Haifaa Ahmed Hasan}, {Hassan F. Al-Layla}, and {Farah N. Ibraheem}.
@@ -66,6 +88,16 @@ Chris Gilbert and Mercy~Abiola Gilbert.
 \newblock 1(3):75--88.
 \newblock \href {https://doi.org/10.31185/wjcm.52}
   {\path{doi:10.31185/wjcm.52}}.
+
+\bibitem{42}
+George Hatzivasilis, Ioannis Papaefstathiou, Charalampos Manifavas, and Ioannis
+  Askoxylakis.
+\newblock Lightweight {{Password Hashing Scheme}} for {{Embedded Systems}}.
+\newblock In Raja~Naeem Akram and Sushil Jajodia, editors, {\em Information
+  {{Security Theory}} and {{Practice}}}, volume 9311, pages 260--270. Springer
+  International Publishing.
+\newblock \href {https://doi.org/10.1007/978-3-319-24018-3_17}
+  {\path{doi:10.1007/978-3-319-24018-3_17}}.
 
 \bibitem{21}
 Andreas Hülsing.
@@ -107,6 +139,11 @@ Venice~Erin Liong, {Jiwen Lu}, {Gang Wang}, Pierre Moulin, and {Jie Zhou}.
 David MacKenzie and Dirk Eddelbuettel.
 \newblock Linux {{Manpage}} time.
 
+\bibitem{40}
+Satoshi Nakamoto.
+\newblock Bitcoin: {{A Peer-to-Peer Electronic Cash System}}.
+\newblock URL: \url{https://bitcoin.org/bitcoin.pdf, abgerufen am 30.09.2025}.
+
 \bibitem{4}
 {National Institute of Standards and Technology (US)}.
 \newblock Secure hash standard.
@@ -133,6 +170,16 @@ Philippe Oechslin.
 Jack O’Connor, Jean-Philippe Aumasson, Samuel Neves, and Zooko
   Wilcox-O’Hearn.
 \newblock One function, fast everywhere.
+\newblock URL:
+  \url{https://raw.githubusercontent.com/BLAKE3-team/BLAKE3-specs/master/blake3.pdf,
+  abgerufen am 30.09.2025}.
+
+\bibitem{45}
+Christof Paar and Jan Pelzl.
+\newblock {\em Understanding Cryptography: A Textbook for Students and
+  Practitioners - {{Kapitel Digitale Signaturen}}}.
+\newblock Springer.
+\newblock URL: \url{https://doi.org/10.1007/978-3-642-04101-3}.
 
 \bibitem{12}
 Christof Paar and Jan Pelzl.
@@ -178,6 +225,14 @@ Douglas~R. Stinson and Maura~B. Paterson.
 \newblock Chapman \& Hall/CRC Press, fourth edition, first issued in paperback
   edition.
 \newblock URL: \url{https://doi.org/10.1201/9781315282497}.
+
+\bibitem{38}
+David Temoshok, James Fenton, Yee-Yin Choong, Naomi Lefkovitz, Andrew
+  Regenscheid, and Justin Richer.
+\newblock Digital {{Identity Guidelines}}: {{Authentication}} and
+  {{Authenticator Management}}.
+\newblock \href {https://doi.org/10.6028/NIST.SP.800-63B-4.2pd}
+  {\path{doi:10.6028/NIST.SP.800-63B-4.2pd}}.
 
 \bibitem{2}
 {The OpenSSL Project Authors}.

@@ -25,17 +25,17 @@
 \contentsline {section}{\numberline {3.5}Datenbanken}{12}{section.3.5}%
 \contentsline {section}{\numberline {3.6}HMAC}{12}{section.3.6}%
 \contentsline {section}{\numberline {3.7}Schlüsselableitungsfunktionen}{13}{section.3.7}%
-\contentsline {section}{\numberline {3.8}Post-Quantum-Kryptografie}{14}{section.3.8}%
-\contentsline {chapter}{\numberline {4}Auswahl und Kombination}{17}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Anwendungsfall}{17}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Eigenschaften der Hashverfahren}{17}{section.4.2}%
-\contentsline {chapter}{\numberline {5}Praxisbeispiel}{19}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Konzeption des Spiels}{19}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Hardware}{19}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Implementierung}{20}{section.5.3}%
-\contentsline {section}{\numberline {5.4}Beispielhafter Spielablauf}{21}{section.5.4}%
-\contentsline {section}{\numberline {5.5}Messung des Stromverbrauchs mittels Power Profiling}{22}{section.5.5}%
-\contentsline {section}{\numberline {5.6}Reflektieren der Ergebnisse}{22}{section.5.6}%
-\contentsline {chapter}{\numberline {6}Zusammenfassung Ausblick}{23}{chapter.6}%
-\contentsline {chapter}{Literaturverzeichnis}{24}{chapter*.5}%
-\contentsline {chapter}{Glossar}{27}{appendix.A}%
+\contentsline {section}{\numberline {3.8}Post-Quantum-Kryptografie}{13}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Auswahl und Kombination}{16}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Anwendungsfall}{16}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Eigenschaften der Hashverfahren}{16}{section.4.2}%
+\contentsline {chapter}{\numberline {5}Praxisbeispiel}{18}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Konzeption des Spiels}{18}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Hardware}{18}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Implementierung}{19}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Beispielhafter Spielablauf}{20}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Messung des Stromverbrauchs mittels Power Profiling}{21}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Reflektieren der Ergebnisse}{21}{section.5.6}%
+\contentsline {chapter}{\numberline {6}Zusammenfassung Ausblick}{22}{chapter.6}%
+\contentsline {chapter}{Literaturverzeichnis}{23}{chapter*.5}%
+\contentsline {chapter}{Glossar}{26}{appendix.A}%
