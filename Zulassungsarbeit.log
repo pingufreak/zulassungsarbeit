@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.6.22)  1 OCT 2025 20:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.6.22)  1 OCT 2025 23:05
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -904,7 +904,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 22--31
 [4]
 
 [5]
-Underfull \hbox (badness 2080) in paragraph at lines 48--48
+Underfull \hbox (badness 2080) in paragraph at lines 51--51
 [][][]\OT1/cmr/m/n/9 SHA-1 Wi-der-ruf, ab-ge-ru-fen am 30.09.25: []$\OT1/cmtt/m
 /n/9 https : / / www . nist . gov / news-[]events / news / 2022 / 12 /
  []
@@ -912,20 +912,26 @@ Underfull \hbox (badness 2080) in paragraph at lines 48--48
 
 
 [6]
-Underfull \hbox (badness 6927) in paragraph at lines 57--57
+Underfull \hbox (badness 4366) in paragraph at lines 55--55
+[][][]\OT1/cmr/m/n/9 Password-Hashing-Competition, ab-ge-ru-fen am 30.09.25: []
+$\OT1/cmtt/m/n/9 https : / / www . password-[]hashing . net /
+ []
+
+
+
+[7]
+Underfull \hbox (badness 6927) in paragraph at lines 59--59
 [][][]\OT1/cmr/m/n/9 Testvektoren NIST Stan-dards, ab-ge-ru-fen am 30.09.25: []
 $\OT1/cmtt/m/n/9 https : / / csrc . nist . gov / projects /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 57--57
+Underfull \hbox (badness 10000) in paragraph at lines 59--59
 [][][]\OT1/cmr/m/n/9 Testvektoren NIST An-wen-dung SHA-256, ab-ge-ru-fen am 30.
 09.25: []$\OT1/cmtt/m/n/9 https : / / github . com /
  []
 
-
-
-[7]) (chapters/kap 03 anwendungen.tex
+) (chapters/kap 03 anwendungen.tex
 
 [8]
 Kapitel 3.
@@ -1215,19 +1221,19 @@ https : / / doi . org / 10 . 1007 /
 
 
 ]
-Underfull \hbox (badness 6741) in paragraph at lines 170--176
+Underfull \hbox (badness 6741) in paragraph at lines 178--184
 []\OT1/cmr/m/n/12 Jack O'Connor, Jean-Philippe Au-mas-son, Sa-mu-el Ne-ves, and
  Zoo-
  []
 
 
-Underfull \hbox (badness 2173) in paragraph at lines 170--176
+Underfull \hbox (badness 2173) in paragraph at lines 178--184
 \OT1/cmr/m/n/12 ko Wilcox-O'Hearn.  One func-ti-on, fast eve-r-y-whe-re.  URL: 
 []$\OT1/cmtt/m/n/12 https :
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 170--176
+Underfull \hbox (badness 10000) in paragraph at lines 178--184
 \OT1/cmtt/m/n/12 / / raw . githubusercontent . com / BLAKE3-[]team / BLAKE3-[]s
 pecs / master /
  []
@@ -1235,7 +1241,7 @@ pecs / master /
 
 
 [24]
-Underfull \hbox (badness 1184) in paragraph at lines 257--264
+Underfull \hbox (badness 1184) in paragraph at lines 265--272
 []\OT1/cmr/m/n/12 A. F. Webs-ter and S. E. Ta-va-res.  On the De-sign of S-Boxe
 s.  In
  []
@@ -1253,7 +1259,12 @@ Underfull \hbox (badness 2799) in paragraph at lines 2--2
  []
 
 
-Underfull \hbox (badness 7451) in paragraph at lines 24--24
+Underfull \hbox (badness 1881) in paragraph at lines 17--17
+[]|\OT1/cmr/m/n/12 Password-Based-Key-Derivation-Function, Re-chen-in-ten-
+ []
+
+
+Underfull \hbox (badness 7451) in paragraph at lines 25--25
 []|\OT1/cmr/m/n/12 Second-Preimage Re-si-
  []
 
@@ -1276,13 +1287,13 @@ LaTeX2e <2025-06-01>
 L3 programming layer <2025-05-26>
  ***********
 Package rerunfilecheck Info: File `Zulassungsarbeit.out' has not changed.
-(rerunfilecheck)             Checksum: 7A704DA0ABBBEC4337E64D6A831984EF;5731.
+(rerunfilecheck)             Checksum: 9718EDC3D9F62B1B5F35849F51DB17E7;5728.
  ) 
 Here is how much of TeX's memory you used:
- 15788 strings out of 468225
- 247621 string characters out of 5432973
- 886586 words of memory out of 5000000
- 43893 multiletter control sequences out of 15000+600000
+ 15793 strings out of 468225
+ 247677 string characters out of 5432973
+ 886700 words of memory out of 5000000
+ 43896 multiletter control sequences out of 15000+600000
  636675 words of font info for 78 fonts, out of 8000000 for 9000
  1146 hyphenation exceptions out of 8191
  63i,12n,67p,1684b,1256s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1305,9 +1316,9 @@ ype1/public/amsfonts/cm/cmti12.pfb><C:/Users/marti/AppData/Local/Programs/MiKTe
 X/fonts/type1/public/amsfonts/cm/cmtt12.pfb><C:/Users/marti/AppData/Local/Progr
 ams/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt8.pfb><C:/Users/marti/AppData/Loc
 al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt9.pfb>
-Output written on Zulassungsarbeit.pdf (32 pages, 416980 bytes).
+Output written on Zulassungsarbeit.pdf (32 pages, 421403 bytes).
 PDF statistics:
- 829 PDF objects out of 1000 (max. 8388607)
- 147 named destinations out of 1000 (max. 500000)
+ 846 PDF objects out of 1000 (max. 8388607)
+ 149 named destinations out of 1000 (max. 500000)
  318 words of extra memory for PDF output out of 10000 (max. 10000000)
 

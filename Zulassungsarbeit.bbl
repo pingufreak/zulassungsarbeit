@@ -109,6 +109,14 @@ Andreas Hülsing.
 \newblock \href {https://doi.org/10.1007/978-3-642-38553-7_10}
   {\path{doi:10.1007/978-3-642-38553-7_10}}.
 
+\bibitem{46}
+Yue Jiang, Yuxuan Wang, Lin Shen, Donald~A. Adjeroh, Zhidong Liu, and Jie Lin.
+\newblock Identification of all-against-all protein–protein interactions
+  based on deep hash learning.
+\newblock 23(1):266.
+\newblock \href {https://doi.org/10.1186/s12859-022-04811-x}
+  {\path{doi:10.1186/s12859-022-04811-x}}.
+
 \bibitem{14}
 Helmut Knebl.
 \newblock {\em Hashverfahren}, pages 111--134.

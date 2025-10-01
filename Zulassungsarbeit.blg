@@ -15,15 +15,15 @@ Database file #1: literatur.bib
 Warning--entry type for "24" isn't style-file defined
 --line 200 of file literatur.bib
 Warning--entry type for "38" isn't style-file defined
---line 411 of file literatur.bib
+--line 412 of file literatur.bib
 Warning--entry type for "4" isn't style-file defined
---line 437 of file literatur.bib
+--line 438 of file literatur.bib
 Warning--entry type for "5" isn't style-file defined
---line 537 of file literatur.bib
+--line 556 of file literatur.bib
 Warning--entry type for "6" isn't style-file defined
---line 552 of file literatur.bib
+--line 571 of file literatur.bib
 Warning--entry type for "7" isn't style-file defined
---line 569 of file literatur.bib
+--line 588 of file literatur.bib
 Warning--to sort, need author or key in 10
 Warning--to sort, need author or key in 18
 Warning--to sort, need author or key in 44
@@ -58,6 +58,8 @@ Warning--empty journal in 9
 Warning--empty year in 9
 Warning--empty year in 42
 Warning--empty year in 21
+Warning--empty journal in 46
+Warning--empty year in 46
 Warning--empty year in 14
 Warning--empty year in 17
 Warning--empty journal in 40
@@ -75,45 +77,45 @@ Warning--empty year in 20
 Warning--empty year in 8
 Warning--empty year in 16
 Warning--empty year in 27
-You've used 39 entries,
+You've used 40 entries,
             2943 wiz_defined-function locations,
-            836 strings with 12303 characters,
-and the built_in function-call counts, 16926 in all, are:
-= -- 1677
-> -- 633
+            842 strings with 12562 characters,
+and the built_in function-call counts, 17472 in all, are:
+= -- 1727
+> -- 668
 < -- 14
-+ -- 229
-- -- 188
-* -- 955
-:= -- 2299
-add.period$ -- 134
-call.type$ -- 39
-change.case$ -- 200
++ -- 242
+- -- 200
+* -- 1002
+:= -- 2382
+add.period$ -- 138
+call.type$ -- 40
+change.case$ -- 209
 chr.to.int$ -- 0
-cite$ -- 90
-duplicate$ -- 525
-empty$ -- 1632
-format.name$ -- 188
-if$ -- 4408
+cite$ -- 93
+duplicate$ -- 536
+empty$ -- 1670
+format.name$ -- 200
+if$ -- 4534
 int.to.chr$ -- 0
-int.to.str$ -- 39
-missing$ -- 37
-newline$ -- 208
-num.names$ -- 80
-pop$ -- 558
+int.to.str$ -- 40
+missing$ -- 38
+newline$ -- 214
+num.names$ -- 82
+pop$ -- 573
 preamble$ -- 1
-purify$ -- 168
+purify$ -- 176
 quote$ -- 0
-skip$ -- 1167
+skip$ -- 1195
 stack$ -- 0
-substring$ -- 534
-swap$ -- 139
-text.length$ -- 48
+substring$ -- 550
+swap$ -- 141
+text.length$ -- 50
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 140
-warning$ -- 51
-while$ -- 107
-width$ -- 41
-write$ -- 397
-(There were 57 warnings)
+type$ -- 144
+warning$ -- 53
+while$ -- 110
+width$ -- 42
+write$ -- 408
+(There were 59 warnings)
