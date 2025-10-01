@@ -22,6 +22,11 @@ Warning--entry type for "6" isn't style-file defined
 --line 437 of file literatur.bib
 Warning--entry type for "7" isn't style-file defined
 --line 454 of file literatur.bib
+Warning--I didn't find a database entry for "38"
+Warning--I didn't find a database entry for "39"
+Warning--I didn't find a database entry for "40"
+Warning--I didn't find a database entry for "42"
+Warning--I didn't find a database entry for "43"
 Warning--to sort, need author or key in 10
 Warning--to sort, need author or key in 18
 Warning--to sort, need author or key in 25
@@ -63,7 +68,7 @@ Warning--empty year in 16
 Warning--empty year in 27
 You've used 32 entries,
             2943 wiz_defined-function locations,
-            797 strings with 10665 characters,
+            802 strings with 10675 characters,
 and the built_in function-call counts, 13868 in all, are:
 = -- 1369
 > -- 517
@@ -102,4 +107,4 @@ warning$ -- 39
 while$ -- 89
 width$ -- 34
 write$ -- 322
-(There were 44 warnings)
+(There were 49 warnings)
