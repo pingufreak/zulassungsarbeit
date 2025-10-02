@@ -98,12 +98,13 @@ Matthew Fritter, Nadir Ould-Khessal, Scott Fazackerley, and Ramon Lawrence.
 \newblock \href {https://doi.org/10.1109/CCECE.2018.8447870}
   {\path{doi:10.1109/CCECE.2018.8447870}}.
 
-\bibitem{9}
-{Haifaa Ahmed Hasan}, {Hassan F. Al-Layla}, and {Farah N. Ibraheem}.
-\newblock A {{Review}} of {{Hash Function Types}} and their {{Applications}}.
-\newblock 1(3):75--88.
-\newblock \href {https://doi.org/10.31185/wjcm.52}
-  {\path{doi:10.31185/wjcm.52}}.
+\bibitem{37}
+Chris Gilbert and Mercy~Abiola Gilbert.
+\newblock Exploring {{Secure Hashing Algorithms}} for {{Data Integrity
+  Verification}}.
+\newblock 7(11).
+\newblock \href {https://doi.org/10.2139/ssrn.5251606}
+  {\path{doi:10.2139/ssrn.5251606}}.
 
 \bibitem{42}
 George Hatzivasilis, Ioannis Papaefstathiou, Charalampos Manifavas, and Ioannis

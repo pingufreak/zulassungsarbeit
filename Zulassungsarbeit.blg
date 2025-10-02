@@ -64,8 +64,8 @@ Warning--empty year in 43
 Warning--empty journal in 31
 Warning--empty year in 31
 Warning--empty year in 30
-Warning--empty journal in 9
-Warning--empty year in 9
+Warning--empty journal in 37
+Warning--empty year in 37
 Warning--empty year in 42
 Warning--empty year in 21
 Warning--empty journal in 46
@@ -90,43 +90,43 @@ Warning--empty year in 16
 Warning--empty year in 27
 You've used 43 entries,
             2943 wiz_defined-function locations,
-            839 strings with 12632 characters,
-and the built_in function-call counts, 18557 in all, are:
-= -- 1842
-> -- 681
+            839 strings with 12613 characters,
+and the built_in function-call counts, 18458 in all, are:
+= -- 1831
+> -- 676
 < -- 14
-+ -- 247
-- -- 202
-* -- 1111
-:= -- 2496
++ -- 244
+- -- 200
+* -- 1098
+:= -- 2483
 add.period$ -- 149
 call.type$ -- 43
-change.case$ -- 219
+change.case$ -- 218
 chr.to.int$ -- 0
 cite$ -- 107
-duplicate$ -- 556
-empty$ -- 1774
-format.name$ -- 202
-if$ -- 4815
+duplicate$ -- 555
+empty$ -- 1767
+format.name$ -- 200
+if$ -- 4796
 int.to.chr$ -- 0
 int.to.str$ -- 43
 missing$ -- 42
 newline$ -- 231
 num.names$ -- 82
-pop$ -- 629
+pop$ -- 628
 preamble$ -- 1
-purify$ -- 183
+purify$ -- 182
 quote$ -- 0
-skip$ -- 1248
+skip$ -- 1250
 stack$ -- 0
-substring$ -- 589
+substring$ -- 569
 swap$ -- 166
 text.length$ -- 74
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 154
 warning$ -- 64
-while$ -- 110
+while$ -- 108
 width$ -- 45
 write$ -- 438
 (There were 70 warnings)
