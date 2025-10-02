@@ -2,23 +2,43 @@
 
 \bibitem{25}
 {{FIPS}} 198-1, {{The Keyed-Hash Message Authentication Code}} ({{HMAC}}).
-\newblock URL: \url{https://doi.org/10.6028/NIST.FIPS.198-1}.
+\newblock \href {https://doi.org/10.6028/NIST.FIPS.198-1}
+  {\path{doi:10.6028/NIST.FIPS.198-1}}.
 
 \bibitem{10}
-Migration zu post-quanten-kryptografie - handlungsempfehlungen des bsi.
+Migration zu post-quanten-kryptografie - handlungsempfehlungen des bsi
+  (abgerufen am 30.09.25).
 \newblock URL:
-  \url{https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Krypto/Post-Quanten-Kryptografie.pdf?__blob=publicationFile&v=1,
-  abgerufen am 30.09.2025}.
+  \url{https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Krypto/Post-Quanten-Kryptografie.pdf}.
+
+\bibitem{47}
+Mindeststandard des bsi zur verwendung von transport layer security (abgerufen
+  am 30.09.25).
+\newblock URL:
+  \url{https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Mindeststandards/Mindeststandard_BSI_TLS_Version_2_4.pdf}.
 
 \bibitem{18}
 {{NIST Special Publication}} 800-107 {{Revision}} 1, {{Recommendation}} for
   {{Applications Using Approved Hash Algorithms}}.
-\newblock URL: \url{https://doi.org/10.6028/NIST.SP.800-107r1}.
+\newblock \href {https://doi.org/10.6028/NIST.SP.800-107r1}
+  {\path{doi:10.6028/NIST.SP.800-107r1}}.
+
+\bibitem{49}
+Raspberry {{Pi Pico}} 1 {{RP2040}} datasheet (abgerufen am 30.09.25).
+\newblock URL:
+  \url{https://datasheets.raspberrypi.com/rp2040/rp2040-product-brief.pdf}.
+
+\bibitem{50}
+Raspberry {{Pi Pico}} 2 {{RP2350}} datasheet (abgerufen am 30.09.25).
+\newblock URL:
+  \url{https://datasheets.raspberrypi.com/rp2350/rp2350-product-brief.pdf}.
 
 \bibitem{44}
 Raspberry {{Pi Pico-series C}}/{{C}}++ {{SDK}}: {{Libraries}} and tools for
   {{C}}/{{C}}++ development on {{Raspberry Pi}} microcontrollers.
-  hardware\_sha256.
+  hardware\_sha256 (abgerufen am 30.09.25).
+\newblock URL:
+  \url{https://datasheets.raspberrypi.com/pico/raspberry-pi-pico-c-sdk.pdf}.
 
 \bibitem{33}
 Ibrahim Alkhwaja, Mohammed Albugami, Ali Alkhwaja, Mohammed Alghamdi, Hussam
@@ -31,9 +51,9 @@ Ibrahim Alkhwaja, Mohammed Albugami, Ali Alkhwaja, Mohammed Alghamdi, Hussam
 
 \bibitem{39}
 Adam Back.
-\newblock Hashcash - {{A Denial}} of {{Service Counter-Measure}}.
-\newblock URL: \url{http://www.hashcash.org/papers/hashcash.pdf, abgerufen am
-  30.09.2025}.
+\newblock Hashcash - {{A Denial}} of {{Service Counter-Measure}} (abgerufen am
+  30.09.25).
+\newblock URL: \url{http://www.hashcash.org/papers/hashcash.pdf}.
 
 \bibitem{28}
 Albrecht Beutelspacher and Marc-Alexander Zschiegner.
@@ -46,7 +66,8 @@ Albrecht Beutelspacher and Marc-Alexander Zschiegner.
 Alex Biryukov, Daniel Dinu, and Dmitry Khovratovich.
 \newblock Argon2: The memory-hard function for password hashing and other
   applications.
-\newblock URL: \url{https://doi.org/10.1109/EuroSP.2016.31}.
+\newblock \href {https://doi.org/10.1109/EuroSP.2016.31}
+  {\path{doi:10.1109/EuroSP.2016.31}}.
 
 \bibitem{7}
 Shu-jen Chang, Ray Perlner, William~E. Burr, Meltem Sonmez~Turan, John~M.
@@ -65,7 +86,8 @@ Lianhua Chi and Xingquan Zhu.
 \bibitem{31}
 given-i={{Pers}} family=DlACONlS, given=Persl and Frederick Mosteller.
 \newblock Methods for {{Studying Coincidences}}.
-\newblock URL: \url{https://doi.org/10.1007/978-0-387-44956-2_39}.
+\newblock \href {https://doi.org/10.1007/978-0-387-44956-2_39}
+  {\path{doi:10.1007/978-0-387-44956-2_39}}.
 
 \bibitem{30}
 Matthew Fritter, Nadir Ould-Khessal, Scott Fazackerley, and Ramon Lawrence.
@@ -73,14 +95,8 @@ Matthew Fritter, Nadir Ould-Khessal, Scott Fazackerley, and Ramon Lawrence.
   {{Embedded Devices}}.
 \newblock In {\em 2018 {{IEEE Canadian Conference}} on {{Electrical}} \&
   {{Computer Engineering}} ({{CCECE}})}, pages 1--5. IEEE.
-\newblock URL: \url{https://doi.org/10.1109/CCECE.2018.8447870}.
-
-\bibitem{37}
-Chris Gilbert and Mercy~Abiola Gilbert.
-\newblock Exploring {{Secure Hashing Algorithms}} for {{Data Integrity
-  Verification}}.
-\newblock 7(11).
-\newblock URL: \url{https://doi.org/10.2139/ssrn.5251606}.
+\newblock \href {https://doi.org/10.1109/CCECE.2018.8447870}
+  {\path{doi:10.1109/CCECE.2018.8447870}}.
 
 \bibitem{9}
 {Haifaa Ahmed Hasan}, {Hassan F. Al-Layla}, and {Farah N. Ibraheem}.
@@ -126,7 +142,10 @@ Helmut Knebl.
 
 \bibitem{19}
 Leslie Lamport.
-\newblock Constructing {{Digital Signatures}} from a {{One Way Function}}.
+\newblock Constructing {{Digital Signatures}} from a {{One Way Function}}
+  (abgerufen am 30.09.25).
+\newblock URL:
+  \url{https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/Constructing-Digital-Signatures-from-a-One-Way-Function.pdf}.
 
 \bibitem{17}
 Venice~Erin Liong, {Jiwen Lu}, {Gang Wang}, Pierre Moulin, and {Jie Zhou}.
@@ -145,12 +164,14 @@ Venice~Erin Liong, {Jiwen Lu}, {Gang Wang}, Pierre Moulin, and {Jie Zhou}.
 
 \bibitem{3}
 David MacKenzie and Dirk Eddelbuettel.
-\newblock Linux {{Manpage}} time.
+\newblock Linux {{Manpage}} time (abgerufen am 30.09.25).
+\newblock URL: \url{https://man7.org/linux/man-pages/man1/time.1.html}.
 
 \bibitem{40}
 Satoshi Nakamoto.
-\newblock Bitcoin: {{A Peer-to-Peer Electronic Cash System}}.
-\newblock URL: \url{https://bitcoin.org/bitcoin.pdf, abgerufen am 30.09.2025}.
+\newblock Bitcoin: {{A Peer-to-Peer Electronic Cash System}} (abgerufen am
+  30.09.25).
+\newblock URL: \url{https://bitcoin.org/bitcoin.pdf}.
 
 \bibitem{4}
 {National Institute of Standards and Technology (US)}.
@@ -170,69 +191,81 @@ Philippe Oechslin.
 \newblock Making a {{Faster Cryptanalytic Time-Memory Trade-Off}}.
 \newblock In Dan Boneh, editor, {\em Advances in {{Cryptology}} - {{CRYPTO}}
   2003}, volume 2729, pages 617--630. Springer Berlin Heidelberg.
-\newblock URL: \url{http://doi.org/10.1007/978-3-540-45146-4_36}, \href
-  {https://doi.org/10.1007/978-3-540-45146-4_36}
+\newblock \href {https://doi.org/10.1007/978-3-540-45146-4_36}
   {\path{doi:10.1007/978-3-540-45146-4_36}}.
 
 \bibitem{36}
 Jack O’Connor, Jean-Philippe Aumasson, Samuel Neves, and Zooko
   Wilcox-O’Hearn.
-\newblock One function, fast everywhere.
+\newblock One function, fast everywhere (abgerufen am 30.09.25).
 \newblock URL:
-  \url{https://raw.githubusercontent.com/BLAKE3-team/BLAKE3-specs/master/blake3.pdf,
-  abgerufen am 30.09.2025}.
+  \url{https://raw.githubusercontent.com/BLAKE3-team/BLAKE3-specs/master/blake3.pdf}.
 
 \bibitem{45}
 Christof Paar and Jan Pelzl.
 \newblock {\em Understanding Cryptography: A Textbook for Students and
   Practitioners - {{Kapitel Digitale Signaturen}}}.
 \newblock Springer.
-\newblock URL: \url{https://doi.org/10.1007/978-3-642-04101-3}.
+\newblock \href {https://doi.org/10.1007/978-3-642-04101-3}
+  {\path{doi:10.1007/978-3-642-04101-3}}.
 
 \bibitem{12}
 Christof Paar and Jan Pelzl.
 \newblock {\em Understanding Cryptography: A Textbook for Students and
   Practitioners - {{Kapitel Hashfunktionen}}}.
 \newblock Springer.
-\newblock URL: \url{https://doi.org/10.1007/978-3-642-04101-3}.
+\newblock \href {https://doi.org/10.1007/978-3-642-04101-3}
+  {\path{doi:10.1007/978-3-642-04101-3}}.
 
 \bibitem{22}
 Christof Paar and Jan Pelzl.
 \newblock {\em Understanding Cryptography: A Textbook for Students and
   Practitioners - {{Kapitel HMAC}}}.
 \newblock Springer.
-\newblock URL: \url{https://doi.org/10.1007/978-3-642-04101-3}.
+\newblock \href {https://doi.org/10.1007/978-3-642-04101-3}
+  {\path{doi:10.1007/978-3-642-04101-3}}.
 
 \bibitem{23}
 Christof Paar and Jan Pelzl.
 \newblock {\em Understanding Cryptography: A Textbook for Students and
   Practitioners - {{Kapitel HMAC KDF}}}.
 \newblock Springer.
-\newblock URL: \url{https://doi.org/10.1007/978-3-642-04101-3}.
+\newblock \href {https://doi.org/10.1007/978-3-642-04101-3}
+  {\path{doi:10.1007/978-3-642-04101-3}}.
 
 \bibitem{13}
 Christof Paar and Jan Pelzl.
 \newblock {\em Understanding Cryptography: A Textbook for Students and
   Practitioners - {{Kapitel Post-Quantum Kryptografie}}}.
 \newblock Springer.
-\newblock URL: \url{https://doi.org/10.1007/978-3-642-04101-3}.
+\newblock \href {https://doi.org/10.1007/978-3-642-04101-3}
+  {\path{doi:10.1007/978-3-642-04101-3}}.
 
 \bibitem{1}
 Paul Rubin, David MacKenzie, and Stuart Kemp.
-\newblock Linux {{Manpage}} dd.
+\newblock Linux {{Manpage}} dd (abgerufen am 30.09.25).
+\newblock URL: \url{https://man7.org/linux/man-pages/man1/dd.1.html}.
 
 \bibitem{20}
 Peter~W Shor.
 \newblock Polynomial-{{Time Algorithms}} for {{Prime Factorization}} and
   {{Discrete Logarithms}} on a {{Quantum Computer}}.
-\newblock URL: \url{https://doi.org/10.1137/S0097539795293172}.
+\newblock \href {https://doi.org/10.1137/S0097539795293172}
+  {\path{doi:10.1137/S0097539795293172}}.
+
+\bibitem{48}
+Abraham Silberschatz, Henry~F. Korth, and S.~Sudarshan.
+\newblock {\em Database System Concepts}.
+\newblock McGraw-Hill, 6th ed edition.
+\newblock URL: \url{ISBN: 978-0-07-352332-3}.
 
 \bibitem{8}
 Douglas~R. Stinson and Maura~B. Paterson.
 \newblock {\em Cryptography: Theory and Practice}.
 \newblock Chapman \& Hall/CRC Press, fourth edition, first issued in paperback
   edition.
-\newblock URL: \url{https://doi.org/10.1201/9781315282497}.
+\newblock \href {https://doi.org/10.1201/9781315282497}
+  {\path{doi:10.1201/9781315282497}}.
 
 \bibitem{38}
 David Temoshok, James Fenton, Yee-Yin Choong, Naomi Lefkovitz, Andrew
@@ -244,7 +277,8 @@ David Temoshok, James Fenton, Yee-Yin Choong, Naomi Lefkovitz, Andrew
 
 \bibitem{2}
 {The OpenSSL Project Authors}.
-\newblock Linux {{Manpage}} openssl.
+\newblock Linux {{Manpage}} openssl (abgerufen am 30.09.25).
+\newblock URL: \url{https://linux.die.net/man/1/openssl}.
 
 \bibitem{24}
 M~S Turan, E~B Barker, W~E Burr, and L~Chen.
@@ -258,8 +292,8 @@ Xiaoyun Wang, Yiqun~Lisa Yin, and Hongbo Yu.
 \newblock Finding {{Collisions}} in the {{Full SHA-1}}.
 \newblock In Victor Shoup, editor, {\em Advances in {{Cryptology}} –
   {{CRYPTO}} 2005}, volume 3621, pages 17--36. Springer Berlin Heidelberg.
-\newblock URL: \url{https://doi.org/10.1007/11535218}, \href
-  {https://doi.org/10.1007/11535218_2} {\path{doi:10.1007/11535218_2}}.
+\newblock \href {https://doi.org/10.1007/11535218_2}
+  {\path{doi:10.1007/11535218_2}}.
 
 \bibitem{27}
 A.~F. Webster and S.~E. Tavares.

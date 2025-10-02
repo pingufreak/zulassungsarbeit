@@ -4,6 +4,10 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \contentsline {table}{\numberline {3.1}{\ignorespaces Gängige Befehle zur Überprüfung von Hashwerten}}{10}{table.3.1}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces LD-OTS: Alle Schlüssel}}{15}{table.3.2}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces LD-OTS: Teilmenge des Privaten Schlüssels}}{15}{table.3.3}%
+\contentsline {table}{\numberline {3.4}{\ignorespaces LD-OTS: Empfangene Signatur und Teilmenge PubKey}}{15}{table.3.4}%
+\contentsline {table}{\numberline {3.5}{\ignorespaces LD-OTS: Geprüfter Hash stimmt überein}}{15}{table.3.5}%
 \addvspace {10\p@ }
 \contentsline {table}{\numberline {4.1}{\ignorespaces Vergleich ausgewählter Hashverfahren}}{17}{table.4.1}%
 \addvspace {10\p@ }
